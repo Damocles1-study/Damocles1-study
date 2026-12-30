@@ -1,8 +1,10 @@
 # 从一张图里找出问题
 
+**[浏览全部 22 件作品](https://damocles1-study.github.io/Damocles1-study/)** · [按技术或项目名查找](https://damocles1-study.github.io/Damocles1-study/#catalog)
+
 我是信息与计算科学专业的本科生。遇到看不懂的结果，我喜欢先找一个能重现它的例子，再做一个可以改参数、看差别的小工具。
 
-**[转动微孔测量线](https://damocles1-study.github.io/pcb-microvia/#angle)** · [看一帧车辆检测](https://damocles1-study.github.io/qujing-vision/#104) · [试一次终端排障](https://damocles1-study.github.io/qishan/#room)
+[转动微孔测量线](https://damocles1-study.github.io/pcb-microvia/#angle) · [看一帧车辆检测](https://damocles1-study.github.io/qujing-vision/#104) · [试一次终端排障](https://damocles1-study.github.io/qishan/#room)
 
 <table>
 <tr>
@@ -94,3 +96,5 @@
 ---
 
 这些项目使用 Claude Code、Codex 等工具辅助开发。我提出需求，在使用中记录问题、反馈和调整，再对照具体样例检查结果。相关代码、运行步骤和实验边界都放在各自仓库里。
+
+[在本机浏览与测试这个作品集](DEVELOPMENT.md)
