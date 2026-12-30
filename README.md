@@ -1,6 +1,6 @@
 # 从一张图里找出问题
 
-**[浏览全部 22 件作品](https://damocles1-study.github.io/Damocles1-study/)** · [按技术或项目名查找](https://damocles1-study.github.io/Damocles1-study/#catalog)
+**[浏览全部 24 件作品](https://damocles1-study.github.io/Damocles1-study/)** · [30 秒看视觉实验](https://damocles1-study.github.io/Damocles1-study/in-action.html#vision) · [按技术或项目名查找](https://damocles1-study.github.io/Damocles1-study/#catalog)
 
 我是信息与计算科学专业的本科生。遇到看不懂的结果，我喜欢先找一个能重现它的例子，再做一个可以改参数、看差别的小工具。
 
@@ -61,6 +61,8 @@
 
 ## 我一直在用的四个复盘中心
 
+[30 秒看四科操作](https://damocles1-study.github.io/Damocles1-study/in-action.html#review)
+
 做错一道题以后，我想直接回到漏看的那个条件。四门课里，这一步各不相同。
 
 | 从一道题回去 | 可以直接试 | 仓库 |
@@ -74,12 +76,14 @@
 
 ### 看一段仿真
 
+- **[第 28 毫秒](https://github.com/Damocles1-study/frame-queue-lab)**　两张报表的 P95 相同，漏掉的却是不同工件。用 Python 复算 200 组队列。[逐件核对](https://damocles1-study.github.io/frame-queue-lab/#compare) · [实验包](https://github.com/Damocles1-study/frame-queue-lab/releases/download/v1.0.0-demo/Frame-Queue-Lab.zip)
 - **[止线 · 月湾路口](https://github.com/Damocles1-study/stopline-junction)**　在同一批车流里换一次信号配时。[体验](https://damocles1-study.github.io/stopline-junction/) · [离线网页](https://github.com/Damocles1-study/stopline-junction/releases/download/v0.1.0-preview.1/Stopline-Junction-Web.zip)
 - **[初芽](https://github.com/Damocles1-study/chuya-lab)**　让小车在认不清路标时再拍一张，比较到达结果。[体验](https://damocles1-study.github.io/chuya-lab/合行/) · [实验包](https://github.com/Damocles1-study/chuya-lab/releases/download/v1.0.0-demo/Chuya-Lab.zip)
 - **[余潮](https://github.com/Damocles1-study/aftertide)**　驾驶红帆船救援，看白鹭怎样从试错中学习。[72 秒实录](https://github.com/Damocles1-study/aftertide/releases/download/v10.0/Aftertide-10-Demo.mp4) · [Mac 预览](https://github.com/Damocles1-study/aftertide/releases/tag/v10.0)
 
 ### 处理手边的事
 
+- **[StudyMate](https://github.com/Damocles1-study/studymate-search)**　查一条串口排障笔记，沿着 BM25 的得分回到原句。[试查字节序](https://damocles1-study.github.io/studymate-search/#serial) · [看检索失误](https://damocles1-study.github.io/studymate-search/#failures) · [离线包](https://github.com/Damocles1-study/studymate-search/releases/download/v1.0.0-demo/StudyMate-Search.zip)
 - **[收齐](https://github.com/Damocles1-study/shouqi)**　对照名单找出缺交、同名和重复文件。[体验](https://damocles1-study.github.io/shouqi/#sample) · [离线网页](https://github.com/Damocles1-study/shouqi/releases/download/v1.1.3-preview.1/Shouqi-Web.zip)
 - **[寄景](https://github.com/Damocles1-study/fieldpost)**　对看两幅画，取一枚邮票，写一张画笺。[体验](https://damocles1-study.github.io/fieldpost/) · [三端预览](https://github.com/Damocles1-study/fieldpost/releases/tag/v1.0.1-preview.1)
 - **[路线台账](https://github.com/Damocles1-study/career-ledger)**　改学制和城市，比较假设条件下的现金流。[体验](https://damocles1-study.github.io/career-ledger/)

@@ -139,3 +139,6 @@ footer a{color:var(--ink)}
 @media(prefers-color-scheme:dark){
  :root{--paper:#101b21;--frame:#1b2a31;--ink:#f4f2ed;--muted:#becacb;--accent:#ffac87;--rule:#394b52;--surface:#142229;--focus:#77c4ff;--back:#9a3f20}
 }
+
+.mast .watch{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+@media(max-width:500px){.mast .github{display:none}}

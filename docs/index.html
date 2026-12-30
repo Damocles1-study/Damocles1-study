@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Damocles1-study · 个人作品集</title>
-<meta name="description" content="从一张图里找出问题。看 PCB 微孔复判、车辆检测、三维仿真和我在日常使用的工具。22 个可体验或下载的个人项目。">
+<meta name="description" content="从一张图里找出问题。看 PCB 微孔复判、车辆检测、三维仿真和我在日常使用的工具。24 个可体验或下载的个人项目。">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="portfolio.css">
 <script src="portfolio.js" defer></script>
@@ -16,7 +16,7 @@
 <a class="skip" href="#catalog">跳到全部作品</a>
 <header class="mast wrap">
   <h1><a href="#top">Damocles1-study</a><span>个人作品集</span></h1>
-  <nav aria-label="站点"><a href="#catalog">全部作品 <b>22</b></a><a href="https://github.com/Damocles1-study">GitHub ↗</a></nav>
+  <nav aria-label="站点"><a class="watch" href="in-action.html">操作实录</a><a href="#catalog">全部作品 <b>24</b></a><a class="github" href="https://github.com/Damocles1-study">GitHub ↗</a></nav>
 </header>
 <main>
 <section aria-label="六件精选" class="wrap featured">
@@ -95,7 +95,7 @@
   <div class="switches" role="group" aria-label="选择一件作品" hidden><button id="select-0" aria-controls="selected-0" aria-pressed="true"><span>01</span>微孔复判</button><button id="select-1" aria-controls="selected-1" aria-pressed="false"><span>02</span>微鉴</button><button id="select-2" aria-controls="selected-2" aria-pressed="false"><span>03</span>取景</button><button id="select-3" aria-controls="selected-3" aria-pressed="false"><span>04</span>止线</button><button id="select-4" aria-controls="selected-4" aria-pressed="false"><span>05</span>栖山</button><button id="select-5" aria-controls="selected-5" aria-pressed="false"><span>06</span>墨识 OCR</button></div>
 </section>
 <section class="wrap chapters" id="catalog" aria-labelledby="catalog-title">
-  <div class="listhead"><h2 id="catalog-title">全部作品</h2><output id="count" aria-live="polite">22 项</output>
+  <div class="listhead"><h2 id="catalog-title">全部作品</h2><output id="count" aria-live="polite">24 项</output>
   <label class="search" hidden><span>查找作品</span><input type="search" id="find" placeholder="项目名称或技术" autocomplete="off" maxlength="64"></label></div>
   <div class="filters" role="group" aria-label="选择类别" hidden><button data-kind="all" aria-pressed="true">全部</button><button data-kind="vision" aria-pressed="false">机器视觉</button><button data-kind="drive" aria-pressed="false">仿真与模型</button><button data-kind="tool" aria-pressed="false">个人工具</button><button data-kind="study" aria-pressed="false">交互读本</button><button data-kind="review" aria-pressed="false">备考复盘</button><button data-kind="creative" aria-pressed="false">创意作品</button></div>
   <p id="empty" hidden>没有符合条件的作品。<button type="button">查看全部</button></p>
@@ -134,6 +134,18 @@
   <header><h3><a href="https://github.com/Damocles1-study/moshi-ocr" class="">墨识 OCR</a></h3><small>机器视觉</small></header>
   <p>离线复核手写稿的字形、偏旁和删除线，导出 Word。</p><p class="stack">Python · ONNX Runtime · Swift</p><div class="actions"><a href="https://github.com/Damocles1-study/moshi-ocr" class="trial">看复核过程</a>
 <a href="https://github.com/Damocles1-study/moshi-ocr/releases/tag/v1.1.0" class="">Mac 下载</a></div>
+</article><article class="card" id="project-studymate-search" data-kind="tool" data-slug="studymate-search">
+  <a class="frame" href="https://damocles1-study.github.io/studymate-search/#serial" aria-label="StudyMate · 技术笔记检索 · 试查字节序"><img src="screenshots/studymate-search.png" alt="串口读数检索结果，右侧列出每个词对首条分数的贡献" width="1920" height="1305" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/studymate-search" class="">StudyMate · 技术笔记检索</a></h3><small>个人工具</small></header>
+  <p>查串口读数为什么颠倒，回到原文逐词核对检索分数。</p><p class="stack">Python · BM25 · JavaScript</p><div class="actions"><a href="https://damocles1-study.github.io/studymate-search/#serial" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/studymate-search" class="">源码</a>
+<a href="https://github.com/Damocles1-study/studymate-search/releases/download/v1.0.0-demo/StudyMate-Search.zip" class="">离线包</a></div>
+</article><article class="card" id="project-frame-queue-lab" data-kind="drive" data-slug="frame-queue-lab">
+  <a class="frame" href="https://damocles1-study.github.io/frame-queue-lab/#tie" aria-label="第 28 毫秒 · 回放队列"><img src="screenshots/frame-queue-lab.png" alt="第 28 毫秒，A 先完成第一件，B 先收到第三件，右侧标出丢帧" width="1980" height="1320" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/frame-queue-lab" class="">第 28 毫秒</a></h3><small>仿真与模型</small></header>
+  <p>同一毫秒到件又完工，先处理谁，会漏掉哪一件？</p><p class="stack">Python · JavaScript · 离散事件</p><div class="actions"><a href="https://damocles1-study.github.io/frame-queue-lab/#tie" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/frame-queue-lab" class="">源码</a>
+<a href="https://github.com/Damocles1-study/frame-queue-lab/releases/download/v1.0.0-demo/Frame-Queue-Lab.zip" class="">离线包</a></div>
 </article><article class="card" id="project-kaoyan-408" data-kind="review" data-slug="kaoyan-408">
   <a class="frame" href="https://damocles1-study.github.io/kaoyan-408/模拟器_循环队列.html" aria-label="408 复盘中心 · 在线体验"><img src="screenshots/kaoyan-408.png" alt="队列中已有五个元素，再次入队被拒绝。右侧显示两个指针和判满条件。" width="1479" height="822" loading="lazy" decoding="async"></a>
   <header><h3><a href="https://github.com/Damocles1-study/kaoyan-408" class="">408 复盘中心</a></h3><small>备考复盘</small></header>
@@ -227,6 +239,6 @@
 <h2>关于这些作品</h2>
 <div><p>我正在学习信息与计算科学。项目使用 Claude Code、Codex 等工具辅助开发。我提出需求，在使用中记录问题、反馈修改，再拿具体例子核验结果。</p>
 <p>视觉网页以合成样本展示，取景另有历史模型的桌面 CPU 对照。仿真、练习环境和设备验证的范围见各仓库。页面使用实际运行截图，寄景图像见<a href="https://github.com/Damocles1-study/fieldpost/blob/main/docs/credits.md">馆藏索引</a>。</p>
-<p><a href="https://github.com/Damocles1-study/Damocles1-study" class="">作品集源码</a>　<a href="#top">返回开头 ↑</a></p></div>
+<p><a href="https://github.com/Damocles1-study" class="">GitHub 主页</a>　<a href="https://github.com/Damocles1-study/Damocles1-study" class="">作品集源码</a>　<a href="#top">返回开头 ↑</a></p></div>
 </div></footer>
 </body></html>

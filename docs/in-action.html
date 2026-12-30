@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>操作实录 · Damocles1-study</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="cinema.css">
+<script defer src="cinema.js"></script>
+</head>
+<body id="top">
+<header class="wrap mast"><h1><a href="./">← 作品集</a><span>操作实录</span></h1>
+<nav aria-label="影片"><a href="#vision">机器视觉</a><a href="#review">四科复盘</a></nav></header>
+<main class="wrap">
+<section id="vision" aria-labelledby="h-vision">
+  <div class="head"><div><span class="type">01　机器视觉　/　30 秒</span><h2 id="h-vision">同一张图，换个判法</h2></div><p>在合成样本上转动测量线、改阈值、切换对齐方式。画面来自网页实验和已算出的模型结果。</p></div>
+  <div class="piece">
+  <figure><video playsinline muted controls preload="none" aria-label="机器视觉操作实录" poster="screenshots/pcb-microvia.png" width="1280" height="900" src="clips/vision.mp4">
+    <track kind="captions" src="clips/vision.zh.vtt" srclang="zh" label="中文解说">
+    <a href="clips/vision.mp4">打开视频文件</a>
+  </video>
+  <figcaption>Chrome 实录 · 无声 · 可开启中文字幕　<a download href="clips/vision.mp4">下载 MP4 · 2.2 MB</a></figcaption>
+  </figure>
+  <ol aria-label="机器视觉分段操作"><li data-start="0">
+   <button type="button" title="从第 0 秒开始" aria-label="跳至第 0 秒，微孔复判" hidden><span>00:00</span> ▶</button>
+   <div><a href="https://damocles1-study.github.io/pcb-microvia/#angle">微孔复判 ↗</a><p>把 48 条测量线转动半格，再回到原位加测 48 条，观察峰值。</p></div>
+   </li><li data-start="8">
+   <button type="button" title="从第 8 秒开始" aria-label="跳至第 8 秒，三帧补查" hidden><span>00:08</span> ▶</button>
+   <div><a href="https://damocles1-study.github.io/pcb-microvia/threshold/index.html#sample=2&amp;limit=25">三帧补查 ↗</a><p>阈值从 0.25 调到 0.40，反光好孔少排队，却放过更多缺口。</p></div>
+   </li><li data-start="15">
+   <button type="button" title="从第 15 秒开始" aria-label="跳至第 15 秒，微鉴" hidden><span>00:15</span> ▶</button>
+   <div><a href="https://damocles1-study.github.io/microsight/#shift">微鉴 ↗</a><p>先看平移样本的灰度差分。换到旋转样本，观察无框时的复核提示。</p></div>
+   </li><li data-start="22">
+   <button type="button" title="从第 22 秒开始" aria-label="跳至第 22 秒，取景" hidden><span>00:22</span> ▶</button>
+   <div><a href="https://damocles1-study.github.io/qujing-vision/#104">取景 ↗</a><p>把检测框与造样标注放到一起。置信度阈值调得很高，原本命中的车也会漏掉。</p></div>
+   </li></ol>
+  </div>
+</section><section id="review" aria-labelledby="h-review">
+  <div class="head"><div><span class="type">02　四科复盘　/　30 秒</span><h2 id="h-review">一次只改一个条件</h2></div><p>先把队列填满，再试一次入队。数学、英语和政治各演示一个我在复习时会反复用到的动作。</p></div>
+  <div class="piece">
+  <figure><video playsinline muted controls preload="none" aria-label="四科复盘操作实录" poster="screenshots/kaoyan-408.png" width="1280" height="900" src="clips/review.mp4">
+    <track kind="captions" src="clips/review.zh.vtt" srclang="zh" label="中文解说">
+    <a href="clips/review.mp4">打开视频文件</a>
+  </video>
+  <figcaption>Chrome 实录 · 无声 · 可开启中文字幕　<a download href="clips/review.mp4">下载 MP4 · 2.0 MB</a></figcaption>
+  </figure>
+  <ol aria-label="四科复盘分段操作"><li data-start="0">
+   <button type="button" title="从第 0 秒开始" aria-label="跳至第 0 秒，408 · 循环队列" hidden><span>00:00</span> ▶</button>
+   <div><a href="https://damocles1-study.github.io/kaoyan-408/模拟器_循环队列.html">408 · 循环队列 ↗</a><p>六个位置只放五个元素。填满后先出队，观察尾指针回绕。</p></div>
+   </li><li data-start="8">
+   <button type="button" title="从第 8 秒开始" aria-label="跳至第 8 秒，数学一 · 路径" hidden><span>00:08</span> ▶</button>
+   <div><a href="https://damocles1-study.github.io/math1-review-center/精读版/第13章_多元函数微分学.html?example=parabola#t1-fn">数学一 · 路径 ↗</a><p>先走直线，再沿抛物线移动，拖动参数对照函数值。</p></div>
+   </li><li data-start="15">
+   <button type="button" title="从第 15 秒开始" aria-label="跳至第 15 秒，英语一 · 查词" hidden><span>00:15</span> ▶</button>
+   <div><a href="https://damocles1-study.github.io/kaoyan-english/新版/演示阅读.html?tab=read">英语一 · 查词 ↗</a><p>在原创短文里点两个词。对着原句查词义、展开译文。</p></div>
+   </li><li data-start="22">
+   <button type="button" title="从第 22 秒开始" aria-label="跳至第 22 秒，政治 · 背诵" hidden><span>00:22</span> ▶</button>
+   <div><a href="https://damocles1-study.github.io/kaoyan-politics/讲义/演示.html">政治 · 背诵 ↗</a><p>在演示讲义中遮住要点，先自己回想，再按顺序揭开。</p></div>
+   </li></ol>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><strong>录制说明</strong><div><p>用 Playwright 在新的 Chrome 会话里实际操作，按原速截取每段并拼接。点击时间可从该段播放，项目名可直达演示。网页使用公开样本，录制时没有加载个人记录。</p>
+<p><a href="https://github.com/Damocles1-study/Damocles1-study/blob/main/tools/record-shows.cjs">录制脚本</a>　<a href="./#catalog">全部作品</a>　<a href="#top">回到顶部 ↑</a></p></div></div></footer>
+</body></html>
