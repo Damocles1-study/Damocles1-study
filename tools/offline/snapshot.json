@@ -1,0 +1,2204 @@
+{
+  "projects": {
+    "pcb-microvia": {
+      "name": "微孔复判",
+      "gh": "https://github.com/Damocles1-study/pcb-microvia",
+      "act": "转动测量线",
+      "live": "https://damocles1-study.github.io/pcb-microvia/#angle",
+      "file": "https://github.com/Damocles1-study/pcb-microvia/releases/download/v1.0.0-demo/pcb-microvia-demo.zip",
+      "source": "docs/screenshots/rays.png",
+      "src": "screenshots/pcb-microvia.png",
+      "sha": "c070d3354536593b7050cec2e50bffcfd366ac74c24bb8261c800bbf0d40bafb"
+    },
+    "microsight": {
+      "name": "微鉴",
+      "gh": "https://github.com/Damocles1-study/microsight",
+      "act": "切换配准结果",
+      "live": "https://damocles1-study.github.io/microsight/#shift",
+      "file": "https://github.com/Damocles1-study/microsight/releases/download/v1.0.0-demo/microsight-demo.zip",
+      "source": "docs/screenshots/shift.png",
+      "src": "screenshots/microsight.png",
+      "sha": "c0f81a30a48903ef0e1fb2d47f45ebb346ff1e41f993af202878ed1f4738cc3a"
+    },
+    "qujing-vision": {
+      "name": "取景",
+      "gh": "https://github.com/Damocles1-study/qujing-vision",
+      "act": "检查第 04 帧",
+      "live": "https://damocles1-study.github.io/qujing-vision/#104",
+      "file": "https://github.com/Damocles1-study/qujing-vision/releases/download/v1.0.0-demo/qujing-vision-demo.zip",
+      "source": "docs/screenshots/detector.png",
+      "src": "screenshots/qujing-vision.png",
+      "sha": "cedf68b4e3a042897f79739236702ba58e8df287d654d9764ded835632236e77"
+    },
+    "drive-demo": {
+      "name": "止线",
+      "gh": "https://github.com/Damocles1-study/drive-demo",
+      "act": "进入驾驶台",
+      "live": "https://damocles1-study.github.io/drive-demo/?demo=1",
+      "file": "https://codeload.github.com/Damocles1-study/drive-demo/zip/refs/heads/main",
+      "source": "docs/images/cockpit.png",
+      "src": "screenshots/drive-demo.png",
+      "sha": "7853d8ef2510ac081f6e54585d9e3c0e9016336d9e0bfc3ad0771f47e064c528"
+    },
+    "qishan": {
+      "name": "栖山",
+      "gh": "https://github.com/Damocles1-study/qishan",
+      "act": "试一次排障",
+      "live": "https://damocles1-study.github.io/qishan/#room",
+      "file": "https://github.com/Damocles1-study/qishan/releases/tag/v5.4.1-preview.1",
+      "source": "assets/screenshots/proxy.png",
+      "src": "screenshots/qishan.png",
+      "sha": "4dcb9361c20ae8f438b57c03a03c5a25959cd279aef9ecae3f59dc687a24e538"
+    },
+    "moshi-ocr": {
+      "name": "墨识 OCR",
+      "gh": "https://github.com/Damocles1-study/moshi-ocr",
+      "act": "看复核过程",
+      "live": "https://github.com/Damocles1-study/moshi-ocr",
+      "file": "https://github.com/Damocles1-study/moshi-ocr/releases/tag/v1.1.0",
+      "source": "docs/character.png",
+      "src": "screenshots/moshi-ocr.png",
+      "sha": "776e67501b706bc8f7017de43aceb6b97da3605e165eb4bda6404a72e7a42725"
+    },
+    "studymate-search": {
+      "name": "StudyMate · 技术笔记检索",
+      "gh": "https://github.com/Damocles1-study/studymate-search",
+      "act": "试查字节序",
+      "live": "https://damocles1-study.github.io/studymate-search/#serial",
+      "file": "https://github.com/Damocles1-study/studymate-search/releases/download/v1.0.0-demo/StudyMate-Search.zip",
+      "source": "docs/screenshots/search.png",
+      "src": "screenshots/studymate-search.png",
+      "sha": "ba21574233d1f833870b7bcc1c1eac70e9fe5cf5b65b4c60add342a86c99cdf6"
+    },
+    "frame-queue-lab": {
+      "name": "第 28 毫秒",
+      "gh": "https://github.com/Damocles1-study/frame-queue-lab",
+      "act": "回放队列",
+      "live": "https://damocles1-study.github.io/frame-queue-lab/#tie",
+      "file": "https://github.com/Damocles1-study/frame-queue-lab/releases/download/v1.0.0-demo/Frame-Queue-Lab.zip",
+      "source": "docs/screenshots/admission.png",
+      "src": "screenshots/frame-queue-lab.png",
+      "sha": "0f9fc1769c2c56af972fdd222ef061a4c3be820abce75b3e3d25d362a9df3da8"
+    },
+    "kaoyan-408": {
+      "name": "408 复盘中心",
+      "gh": "https://github.com/Damocles1-study/kaoyan-408",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/kaoyan-408/模拟器_循环队列.html",
+      "file": null,
+      "source": "docs/screenshots/queue.png",
+      "src": "screenshots/kaoyan-408.png",
+      "sha": "eeb67c367019a5cadd31dd323a1a0ca21592a64158123f19bd307691260520c7"
+    },
+    "math1-review-center": {
+      "name": "数学一复盘中心",
+      "gh": "https://github.com/Damocles1-study/math1-review-center",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/math1-review-center/精读版/第13章_多元函数微分学.html?example=parabola#t1-fn",
+      "file": null,
+      "source": "docs/screenshots/parabola.png",
+      "src": "screenshots/math1-review-center.png",
+      "sha": "c43712de59fe06bffe9d0109a8c27a27e32f48db359f54d54c3fd75a793f9dd4"
+    },
+    "kaoyan-english": {
+      "name": "英语一阅读复盘",
+      "gh": "https://github.com/Damocles1-study/kaoyan-english",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/kaoyan-english/新版/演示阅读.html?tab=read&word=frame",
+      "file": null,
+      "source": "docs/screenshots/reading.png",
+      "src": "screenshots/kaoyan-english.png",
+      "sha": "dbac7bac0984fee3afa560b3de3cbcac906be772bae0f0d90f7cc58d5e78f4a7"
+    },
+    "kaoyan-politics": {
+      "name": "政治复盘中心",
+      "gh": "https://github.com/Damocles1-study/kaoyan-politics",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/kaoyan-politics/讲义/演示.html",
+      "file": null,
+      "source": "docs/screenshots/lesson.png",
+      "src": "screenshots/kaoyan-politics.png",
+      "sha": "ad89517c17972426138f24e7d3f2c816f71e262e5fef6eaf2fcca1e7c43f51e6"
+    },
+    "stopline-junction": {
+      "name": "止线 · 月湾路口",
+      "gh": "https://github.com/Damocles1-study/stopline-junction",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/stopline-junction/",
+      "file": "https://github.com/Damocles1-study/stopline-junction/releases/tag/v0.1.0-preview.1",
+      "source": "docs/screenshots/moon-bay.jpg",
+      "src": "screenshots/stopline-junction.jpg",
+      "sha": "d9c6501d25cdf9033cf1868e0b46b2455d6cad5faf3591feec82ffd1672ff61b"
+    },
+    "chuya-lab": {
+      "name": "初芽",
+      "gh": "https://github.com/Damocles1-study/chuya-lab",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/chuya-lab/合行/",
+      "file": "https://github.com/Damocles1-study/chuya-lab/releases/download/v1.0.0-demo/Chuya-Lab.zip",
+      "source": "docs/screenshots/retake.jpg",
+      "src": "screenshots/chuya-lab.jpg",
+      "sha": "8c6f552ced03cb7007141f72d14acce3da09af663ba121116e34323bb03fd3ce"
+    },
+    "shouqi": {
+      "name": "收齐",
+      "gh": "https://github.com/Damocles1-study/shouqi",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/shouqi/#sample",
+      "file": "https://github.com/Damocles1-study/shouqi/releases/tag/v1.1.3-preview.1",
+      "source": "docs/screenshots/example.jpg",
+      "src": "screenshots/shouqi.jpg",
+      "sha": "471c23d46ee8f1c8badfbbfa88faa8d5369ccff9cb2cec0d2f410362838ce45b"
+    },
+    "fieldpost": {
+      "name": "寄景",
+      "gh": "https://github.com/Damocles1-study/fieldpost",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/fieldpost/",
+      "file": "https://github.com/Damocles1-study/fieldpost/releases/tag/v1.0.1-preview.1",
+      "source": "docs/screenshots/wheat.jpg",
+      "src": "screenshots/fieldpost.jpg",
+      "sha": "bb59ec44a245d52ef6898f101995fac8f289f860b43ee0d8511294cb23923ba8"
+    },
+    "aftertide": {
+      "name": "余潮 · 鹭书",
+      "gh": "https://github.com/Damocles1-study/aftertide",
+      "act": "72 秒实录",
+      "live": "https://github.com/Damocles1-study/aftertide/releases/download/v10.0/Aftertide-10-Demo.mp4",
+      "file": "https://github.com/Damocles1-study/aftertide/releases/tag/v10.0",
+      "source": "docs/sailing.jpg",
+      "src": "screenshots/aftertide.jpg",
+      "sha": "4c72cac24f11e41578bf5de7d6928d0b18a62f8fa1388d4e39d0f9d3017a0af3"
+    },
+    "hinge-lab": {
+      "name": "合页 · 洄湾夜场",
+      "gh": "https://github.com/Damocles1-study/hinge-lab",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/hinge-lab/",
+      "file": "https://github.com/Damocles1-study/hinge-lab/releases/download/v0.1.0-preview.1/Hinge-Lab.zip",
+      "source": "docs/screenshots/arrival.jpg",
+      "src": "screenshots/hinge-lab.jpg",
+      "sha": "e8cc5d336df9e857582f46534d28b8cac066e110c9db53ce31f13c1222329b4a"
+    },
+    "genesis-library": {
+      "name": "创世书房",
+      "gh": "https://github.com/Damocles1-study/genesis-library",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/genesis-library/",
+      "file": null,
+      "source": "docs-preview/shelf.jpg",
+      "src": "screenshots/genesis-library.jpg",
+      "sha": "4a4d0ac649a7c561966559987423b716a66e931f1593452a3d83520c76a72bd9"
+    },
+    "computer-genesis": {
+      "name": "计算机创世记",
+      "gh": "https://github.com/Damocles1-study/computer-genesis",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/computer-genesis/",
+      "file": null,
+      "source": "docs-preview/screen.jpg",
+      "src": "screenshots/computer-genesis.jpg",
+      "sha": "ead989cdab511f5dfd6d1ab0538b52ba4ec44139abfc537f2e4de5fe3b08797a"
+    },
+    "shufen-sucheng": {
+      "name": "数分速成",
+      "gh": "https://github.com/Damocles1-study/shufen-sucheng",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/shufen-sucheng/",
+      "file": null,
+      "source": "docs-preview/sum.jpg",
+      "src": "screenshots/shufen-sucheng.jpg",
+      "sha": "e9b68a13f3685f1e904fab4f980d870bb5fd4d116266bec32fd482e5a962e169"
+    },
+    "know-the-world": {
+      "name": "认识世界",
+      "gh": "https://github.com/Damocles1-study/know-the-world",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/know-the-world/",
+      "file": null,
+      "source": "docs-preview/screen.jpg",
+      "src": "screenshots/know-the-world.jpg",
+      "sha": "21305eccd6b052988965fef4063c9f1cac225c6aa04ef93466624519d614f6fc"
+    },
+    "career-ledger": {
+      "name": "路线台账",
+      "gh": "https://github.com/Damocles1-study/career-ledger",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/career-ledger/",
+      "file": null,
+      "source": "docs-preview/screen.jpg",
+      "src": "screenshots/career-ledger.jpg",
+      "sha": "d0c59c3fdd661211b3f5e0e94bc7b11e2c0df3cf2e49376eec035d18117a97ec"
+    },
+    "lucid": {
+      "name": "清醒",
+      "gh": "https://github.com/Damocles1-study/lucid",
+      "act": "在线体验",
+      "live": "https://damocles1-study.github.io/lucid/",
+      "file": null,
+      "source": "docs/screenshots/landing.png",
+      "src": "screenshots/lucid.png",
+      "sha": "c178e0d44b4b0e54af3c9c3d6d98ed37c0b2fb09fa7ce71022a0acd8c44133e9"
+    }
+  },
+  "sources": {
+    "pcb-microvia": {
+      "remote": "3c696334910dbbdb6359dd0ae971dcea3da7b27a",
+      "sources": {
+        "index.html": [
+          9293,
+          "21fa020fc8e0099077299dd079bcdc56be784ef0dc82278384a2cfb493d88798"
+        ],
+        "scope-engine.js": [
+          6366,
+          "25853a61c56b98c2e93ec2779b55de8fca21785d315028f6fe1ecde4f5ddce1f"
+        ],
+        "scope.css": [
+          9218,
+          "a4d00095093902de44092e1456c4d505ed84e1b1c1e4c1c0419b3d5ad1c30d59"
+        ],
+        "scope.js": [
+          16535,
+          "1129868b28eae95185834bca0f9513ed9815e5deebb966a992c9ea726bb3642f"
+        ],
+        "trials.js": [
+          144193,
+          "8defccc358ab0b06a6fde8e818bf35b2456816e171acb1a834971814db16d19b"
+        ],
+        "threshold/all.csv": [
+          26054,
+          "a07772b37ac0f4c6472fec753d6cc5ba009641a93cb774f830258a903a518657"
+        ],
+        "threshold/index.html": [
+          105930,
+          "0649340ffcaa3831fb7f8049fcab1996992d4e3bfcfdf2bb84d5cec991cea013"
+        ],
+        "docs/screenshots/rays.png": [
+          414205,
+          "c070d3354536593b7050cec2e50bffcfd366ac74c24bb8261c800bbf0d40bafb"
+        ],
+        "docs/screenshots/profile.png": [
+          272076,
+          "1f7d501c24369d7a8c42a9b29d9264c4cdaf3c683d762016f1619f95d122a5ba"
+        ],
+        "docs/screenshots/capacity.png": [
+          205003,
+          "512955a66386c7378c37bd6b2296639d36c8938998d2e5103abfb0831fefd6b2"
+        ],
+        "docs/screenshots/glare.png": [
+          168398,
+          "fc9638fd7e2443391a52945132e9e36d6cb553be2af0b985950bbc9892ed9f72"
+        ]
+      }
+    },
+    "microsight": {
+      "remote": "39b8de51164dde540cd10806be0f6d840482aafc",
+      "sources": {
+        "index.html": [
+          5354,
+          "2744f0a559f415203f20381a9dcd27e756c66552bb83c41d41eb053776313394"
+        ],
+        "demo/cases.js": [
+          2593231,
+          "6702ff5c215e95367ec8d4243008fc1948f61a9ea8c89d978681b832b6bbc98c"
+        ],
+        "demo/replay.js": [
+          4799,
+          "3df1b28e7e457d78a148ac1db6136038678cfd011fdbfde63d4d3f622c743790"
+        ],
+        "demo/scores.csv": [
+          1951,
+          "36637e23ab39e58b3a9d40b0082e3936a323f64b747c26c4f525d0d600d8047c"
+        ],
+        "second-light/index.html": [
+          18935,
+          "e8510c49db3d161c41d2154fe25f71fd887e981b2216d41eb14e315da52e6b1d"
+        ],
+        "docs/screenshots/shift.png": [
+          307722,
+          "c0f81a30a48903ef0e1fb2d47f45ebb346ff1e41f993af202878ed1f4738cc3a"
+        ],
+        "docs/screenshots/studio.png": [
+          538793,
+          "d3c664721367b3a0062b540edda88c6e13cc7556705e717ad1a2ecd80c78e65f"
+        ],
+        "docs/screenshots/compare.png": [
+          125042,
+          "f95c296433950b4a58e52cbfdb755be896aec0597046bdf8db164b846cd45b31"
+        ],
+        "docs/screenshots/faint.png": [
+          156588,
+          "f211d52dbdcf27fb5f677a8935adf897c3bd0b12df986ddfed44e5fdeb21e831"
+        ],
+        "docs/screenshots/second-light.png": [
+          350700,
+          "df05984375c5d2b749c24cb4bb748c482616289ca538f8709cbacea5c0e64e68"
+        ],
+        "docs/screenshots/lab.png": [
+          192603,
+          "7307001ad59e57ce4eb23eb068b9d0351b63898dbc3ee2b89882d6fdbf992727"
+        ],
+        "docs/screenshots/edge.png": [
+          101899,
+          "ebd91e7fa9320324106b45c511064acaf282a58e569e6ca18fad22d5d76463e5"
+        ]
+      }
+    },
+    "qujing-vision": {
+      "remote": "87c2fc2dc63d23d3e48206c5eea629aad4230e9c",
+      "sources": {
+        "index.html": [
+          4242,
+          "acad53b998450aad07aab78b2eecc60b67e177c985ec2fdba7c7f79177929371"
+        ],
+        "road-eye.js": [
+          8761,
+          "c9425dc925f1dcfdc1670e25a1e2f8d2ea2558fc7b23fb4c181801b1558f8215"
+        ],
+        "road-scene.js": [
+          5052,
+          "145da37cb0ccdd4f13ee3d82e9cd8322cd021699367ed26513aa6ac3c7eccc3d"
+        ],
+        "road-ui.js": [
+          6725,
+          "bf7d7ab82ee5180f4d87de70ef2e01fa7d514154a600dd29c5223bda85250154"
+        ],
+        "road.js": [
+          3623,
+          "fac12d8707f86ca1fa8a088be919d77c1592f43c5fb105771da8df0b6419eef8"
+        ],
+        "shell.js": [
+          1170,
+          "95ea6253330e55df09bd5115e77251c0688e0ffcbcc5389823a98a07bc0b3038"
+        ],
+        "start.js": [
+          275,
+          "ba9a93d2c5d79c841cb42465147ca865075f0e394158fbad2b264b0d1210b000"
+        ],
+        "viewer.js": [
+          4936,
+          "ce9ca13e9f095e1cc64016cce39a2c5a7eb7a2718e577fb3e492581a3ad2d2df"
+        ],
+        "sheet.css": [
+          20300,
+          "c8e48fbda8ff41d59822abbaef781d83c4ce7361a5e16b7885ac1fe494719218"
+        ],
+        "viewer.css": [
+          3432,
+          "58a1d4c7b82c86e12b52fc352efdef43318999c8e90c15500e3368a9397ca1f8"
+        ],
+        "examples/frame-101.png": [
+          185209,
+          "461a36d1d2f969f53a2cf099aaab495a73cb9d0f9e0a200c855c12688833e455"
+        ],
+        "examples/frame-102.png": [
+          187273,
+          "17b5418a5f072ded4aa1f732a9c50eec848f2373664348a1eb665edea1a9d776"
+        ],
+        "examples/frame-103.png": [
+          183617,
+          "5d3e1ac13514e7e94636a6b7fd4dfd2048121508f6bb975e8a8f405dccfb9670"
+        ],
+        "examples/frame-104.png": [
+          176518,
+          "a9c001e2b71de79203b547b78b53f709234ecb1af21b511c8941f688c1a48a71"
+        ],
+        "examples/frame-105.png": [
+          185131,
+          "d03d1d2328d51be4cbf334e2d7b13022832cf37fc89f1c4253cf13772a36008d"
+        ],
+        "examples/frame-106.png": [
+          185726,
+          "7b2e5cc5755c4f225db0a5a210dddebe9e19d9ef526d5d531c498ce49557f7b5"
+        ],
+        "examples/frame-107.png": [
+          183599,
+          "030045d9e925e104b0c9dd8c8ee501bb1f8dddaac55fe46eb1c51350963fd56b"
+        ],
+        "examples/frame-108.png": [
+          176410,
+          "cc7f87ca0b0f146403b785fc748c256826c0a583b3814c9c70bd950f2061304a"
+        ],
+        "examples/results.js": [
+          45038,
+          "1babc9b855e67bde7527e4708b72a2307348d46751a10bba1a69d589ee9024b3"
+        ],
+        "road.html": [
+          4751,
+          "cd4ec5ce35e6c52e3522e6b9950690a5c1eecb147930b0d37bebf75e0a9bcd23"
+        ],
+        "transfer/model.html": [
+          20157,
+          "555dfa6e490125b02a2f33571371ff62885e020498a12213dba2f88373cccd36"
+        ],
+        "transfer/air/held.csv": [
+          1649,
+          "c775b821eadf28f3692264918e8f442eb1aa62fe22eec5737c99d7fd6acddf90"
+        ],
+        "transfer/air/transfer.csv": [
+          1750,
+          "94c0b3ceaf1e380c2e8a6fa0e1e3474539c283df8cff76bb46e9b048289d5413"
+        ],
+        "transfer/air/metrics.py": [
+          1691,
+          "d472d6a8c516d408d4d6a2617efb98c8a65b05072c7a1ec7c7ff643be46d9414"
+        ],
+        "transfer/air/transfer.py": [
+          1470,
+          "c66203650a95dba4c43b145393e2eaf92b6baf6ce09db210f7209f6775a5d69a"
+        ],
+        "docs/screenshots/detector.png": [
+          229237,
+          "cedf68b4e3a042897f79739236702ba58e8df287d654d9764ded835632236e77"
+        ],
+        "docs/screenshots/tracking.png": [
+          403318,
+          "d9630a5f06ef0a7077762669e968c371f74caea65809ecb724bb902fc25ce91a"
+        ],
+        "docs/screenshots/stream.png": [
+          127573,
+          "c4fd5dce8935e08ec62ec02fd585c7ec04f3e2197df8b36074e85e02e915359f"
+        ],
+        "docs/screenshots/transfer.png": [
+          206688,
+          "de00d52f18ba7d338c4125ce78dbd24e590bc35e6fe9478f97797da68bf8b812"
+        ]
+      }
+    },
+    "qishan": {
+      "remote": "f4aa57b027f3508d6c923ed6079f47df5cbac3df",
+      "sources": {
+        "docs/index.html": [
+          148174,
+          "6478612b7692ae9058dc011ed237c9e86aae753f70c9902576b1227bead27ba6"
+        ],
+        "docs/reader.js": [
+          68649,
+          "2c84c40fd288929b54dc3381d2cbd4d06765f5676d91c08535cbd56f0427e8e9"
+        ],
+        "docs/style.css": [
+          634538,
+          "fad055379f6ac4b8ea825b95bde9d1123abfe21ca90fa6b286a2189c7ca7252b"
+        ],
+        "docs/terminal.js": [
+          4123599,
+          "547f7d3121e19d4eadd3534c1015815aeee563a900ffc3a6eb9b56b746382b03"
+        ],
+        "docs/见微.html": [
+          8379,
+          "01e857d6a9b2a98006c0ca9d3c051a808d84e08e9e7f5d4ba774b5547e2d476a"
+        ],
+        "docs/icon.png": [
+          51102,
+          "218c8d1a8ad588941cff32534b360c5a551e844ca29ba186f08356dc6a1db02b"
+        ],
+        "docs/mountains.png": [
+          2524627,
+          "6dca447ccf530595bace31b5cbefbebd6bfac657f95a6d3987e4554b2df769b2"
+        ],
+        "assets/screenshots/proxy.png": [
+          341190,
+          "4dcb9361c20ae8f438b57c03a03c5a25959cd279aef9ecae3f59dc687a24e538"
+        ],
+        "assets/screenshots/terminal.png": [
+          2654480,
+          "c5ddb3bdb5417de6104ad2dcea4795960340bccbccd2c852679189f975f7d125"
+        ],
+        "assets/screenshots/alerts.png": [
+          424035,
+          "7ee1f638aea9e0173e97108d427b2886ed3e5dd17c80a1f91b2da16057eb3c0b"
+        ],
+        "assets/screenshots/python.png": [
+          207782,
+          "102df5ccaf7f1b904910c405b901219d12213fc5c477f2289284c93a27b43d7f"
+        ],
+        "assets/screenshots/microvia.png": [
+          1037243,
+          "0e657f824eda9ca44d7c5260ba10adafe28545654f87849b6b28bbb30067538c"
+        ],
+        "assets/screenshots/growth.png": [
+          216603,
+          "701acd6117abb58bc778724d919655555a43317cca327e52baac87477f76ab49"
+        ]
+      }
+    },
+    "frame-queue-lab": {
+      "remote": "600eec494d3d6a87e9ea4a57c1d5effca1c2d96b",
+      "sources": {
+        "index.html": [
+          32168,
+          "88ab04dd1a8a3946b5ccf7a002bfe6e75d78f3f143b06058a6d73053f2652840"
+        ],
+        "docs/screenshots/admission.png": [
+          192219,
+          "0f9fc1769c2c56af972fdd222ef061a4c3be820abce75b3e3d25d362a9df3da8"
+        ],
+        "docs/screenshots/arrival.png": [
+          260252,
+          "be0e87a78ea712ec6a2056e5367d03d783169a317effebc6912a713092f11cc8"
+        ],
+        "docs/screenshots/identities.png": [
+          236288,
+          "d6e4f006d8646021599f682ab8e15ed0447ee435b701e0cba24822c5ec018240"
+        ],
+        "docs/screenshots/recheck.png": [
+          172519,
+          "45909122e2815eb804703186ea3adc7140fe9e4707d808034ce4a38a57ffa533"
+        ]
+      }
+    },
+    "studymate-search": {
+      "remote": "0fa2e51b2d5a76ce39a0b43a8ebf800f0122fdf7",
+      "sources": {
+        "index.html": [
+          3595,
+          "f807d835da0b6162d0635d96f155e2f3f2c5acba7fd3763614893d4e93aadf4e"
+        ],
+        "web/app.js": [
+          11582,
+          "591a2db0fc84e37e3f07471cb1ff3217f90bd33d2add1665bea989cbe6ec9e4f"
+        ],
+        "web/engine.js": [
+          3538,
+          "08de863b5ae1306da04927207e0bea32e3046c11a861d1b41c15a1ad1f784ba8"
+        ],
+        "web/style.css": [
+          10890,
+          "cfa11a182b18a89651eb471c4f7b1cceac19f104a2deb42ff8787baa1d30a50e"
+        ],
+        "web/sample.js": [
+          12509,
+          "14722136051a8a33bfab35a978f2753d17f1ebff405291f0eaf8871800c65d1a"
+        ],
+        "docs/screenshots/search.png": [
+          259184,
+          "ba21574233d1f833870b7bcc1c1eac70e9fe5cf5b65b4c60add342a86c99cdf6"
+        ],
+        "docs/screenshots/source.png": [
+          329936,
+          "d12dda452a1898f1b7bafec038e413fdbd24049f4ddb6e857e49504aa177dbf2"
+        ],
+        "docs/screenshots/refusal.png": [
+          189889,
+          "922c8656437c33e411ad86aa8a3706a97220278e48797060018835a016bd7a86"
+        ],
+        "docs/screenshots/benchmark.png": [
+          181100,
+          "1dcd13557df7b67b2ce7b75a6f548dff90467289f970d45ef414c7a815eeb126"
+        ]
+      }
+    },
+    "shouqi": {
+      "remote": "35433de32b07cffcef279aa67ac133f9929a989b",
+      "sources": {
+        "index.html": [
+          155314,
+          "2313a4064a980573553de03a1a9b04fa380448d9fce1ebcbfe7744bb5138dac7"
+        ],
+        "docs/screenshots/example.jpg": [
+          129663,
+          "471c23d46ee8f1c8badfbbfa88faa8d5369ccff9cb2cec0d2f410362838ce45b"
+        ],
+        "docs/screenshots/preview.jpg": [
+          74284,
+          "8acb115963bcdd93b68f2322ec58c9ba39b6e87654cd7a9510cbf13d78a42bc4"
+        ],
+        "docs/screenshots/verify.jpg": [
+          62501,
+          "ae54e952e97bff21e590db6e514fe9ed642108de5f12ae3e055ccd04fc8d10ad"
+        ],
+        "docs/screenshots/matched.jpg": [
+          127459,
+          "c0b2609382f49577da87b12bf0c0e22fba807f1220a387dc73bad219e7eca92b"
+        ]
+      }
+    },
+    "stopline-junction": {
+      "remote": "bd1563e666cdce6d869b9ec90610dbfb9f3af651",
+      "sources": {
+        "index.html": [
+          237412,
+          "99a85bf23a3a74870796e886c6c40e96c41e4efbb1a3961d6555c4fe711f7b8d"
+        ],
+        "vendor/THREE-LICENSE.txt": [
+          1081,
+          "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+        ],
+        "vendor/three.min.js": [
+          669884,
+          "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+        ],
+        "simulation.js": [
+          7805,
+          "7a6c22fc737371251d2685a51b8edb91d7d916fb46b84658a8741c7f9961a8ed"
+        ],
+        "observation.js": [
+          1130,
+          "e7e017340195ff75539f1743f175a5c8fb18a7e76baf03068d04e296cc3a36e1"
+        ],
+        "review.js": [
+          1508,
+          "8bfca36401e37325cdc3b0b68bdfe83bc8dc8f891f2833d0b83df6d7a2cb6b27"
+        ],
+        "scene.js": [
+          26313,
+          "953276de00dd337881cadd6434a022d6a7f5721c0f4fcb017ab53632810b7e8c"
+        ],
+        "map.js": [
+          2637,
+          "8391454c6fc5645eb56ecbe770197389230ace05cd9764fdbdb76732c3833716"
+        ],
+        "metrics.js": [
+          6966,
+          "6e839873e3faef562b83faac22e9b7381a271f2eb011f83774378366d27b1d5b"
+        ],
+        "docs/screenshots/moon-bay.jpg": [
+          247848,
+          "d9c6501d25cdf9033cf1868e0b46b2455d6cad5faf3591feec82ffd1672ff61b"
+        ],
+        "docs/screenshots/pair.jpg": [
+          146474,
+          "736541eff0b2294a947fabbad2ca6236b376be157999dbd648b00768215f00df"
+        ],
+        "docs/screenshots/tracking.jpg": [
+          174031,
+          "33cdce5233dff0edaa3f11e363616e2d83bd833cf630b23fab15034aa0d8d9c0"
+        ],
+        "docs/screenshots/budget.jpg": [
+          131272,
+          "46c5228d95b3f329cc5ecbc48f0973a5d2077b24d952bcdeae0ef2b7006f7dcf"
+        ]
+      }
+    },
+    "hinge-lab": {
+      "remote": "63f5892d11e8150ca1d74d4f67077cdf48cca7df",
+      "sources": {
+        "index.html": [
+          374163,
+          "70e038f04415354da2ad106eeaa7c5eb212b674fb8269c0365181169382f0588"
+        ],
+        "docs/screenshots/arrival.jpg": [
+          162381,
+          "e8cc5d336df9e857582f46534d28b8cac066e110c9db53ce31f13c1222329b4a"
+        ],
+        "docs/screenshots/blocked.jpg": [
+          134955,
+          "6958875cd027bc3a04588b76020925e19a80f00d68cd6dfb62a6980d299c3155"
+        ],
+        "docs/screenshots/glare.jpg": [
+          163468,
+          "8264935b3e13029bb0addf7dce9bcd6815875b4f901822a1bbe1607eb17a4b15"
+        ],
+        "docs/screenshots/ticket.jpg": [
+          118887,
+          "c2ac58ba709c66db3c408bcb924d4fa48688be79e8e903e9980774be2f110c2a"
+        ]
+      }
+    },
+    "kaoyan-408": {
+      "remote": "69e26b9f7d07e344184eaec420c64817e5a37ca1",
+      "sources": {
+        "模拟器_循环队列.html": [
+          17577,
+          "a02192bcba1fa8ea97a7aa7df3ef7c06c05ba1330b862523d0cb3140fd78a348"
+        ],
+        "docs/screenshots/queue.png": [
+          131404,
+          "eeb67c367019a5cadd31dd323a1a0ca21592a64158123f19bd307691260520c7"
+        ],
+        "docs/screenshots/paging.png": [
+          77468,
+          "8aa249e449b60d3cb108ccd930357d92a5c97ef47f2df263db9da3a88c149951"
+        ],
+        "docs/screenshots/review.png": [
+          183055,
+          "7236d03ff45735913970b83667b1cdd5f6f5514961f9b382296107a312e1d2f9"
+        ],
+        "docs/screenshots/stats.png": [
+          98801,
+          "9939c28adb9fc9b08d6ddb7ef67f5720b7962d1beaaa9ac3120f3ace6853ad45"
+        ],
+        "docs/screenshots/reserve.png": [
+          162720,
+          "9a0338e83eb877f81ff7b1fd31a16746112d90dbb916eb83cbed254b482671e7"
+        ]
+      }
+    },
+    "drive-demo": {
+      "remote": "e50ea687f0e4bd2fbbeb06f1d3287fb5b336bd65",
+      "sources": {
+        "docs/images/cockpit.png": [
+          559770,
+          "7853d8ef2510ac081f6e54585d9e3c0e9016336d9e0bfc3ad0771f47e064c528"
+        ],
+        "docs/images/gallery.jpg": [
+          329039,
+          "760f77b455ff8c398f1bfb015294d1ece280837737026fef2926b448754859f4"
+        ],
+        "docs/images/decision.png": [
+          547321,
+          "6d23cff6e8f6cae5a21b7f6393d6000e3c53631df17b552d4d38ad08ab6d38b9"
+        ],
+        "docs/images/prediction.png": [
+          87635,
+          "a161b2dce28372d0cb44062715b03f09cc6d41a27954dec46da1ecec337ccd0a"
+        ],
+        "docs/images/optics-lens.png": [
+          336626,
+          "b854acd52c807aba94ae7aa1934ec956fcae12c07ca27199fc78d6ca963fc50c"
+        ],
+        "docs/images/motion.mp4": [
+          2985775,
+          "66ddd51c1d6103ab0edf4166164f7afb1d48f427fb41c5018af010e82a4d2594"
+        ]
+      }
+    },
+    "moshi-ocr": {
+      "remote": "4886de53829b987ee438c6ddc754f0dc1bb4da69",
+      "sources": {
+        "docs/character.png": [
+          159973,
+          "776e67501b706bc8f7017de43aceb6b97da3605e165eb4bda6404a72e7a42725"
+        ],
+        "docs/home.png": [
+          1325428,
+          "62e3fdeec69b7405c53a3bad200eef6df668e1cdc52f8217ae096d270f61d456"
+        ],
+        "docs/review.png": [
+          198414,
+          "5e547f0ff3e24cc2e4317d8858d46949144b89062f3ae1c99b43d69d0b5bd24a"
+        ],
+        "docs/merge.png": [
+          105054,
+          "8f8776275dbe2513bc46a2a91e30a4c59e78f6602cda089de79b6f57354f4692"
+        ]
+      }
+    },
+    "math1-review-center": {
+      "remote": "fbb21ed28149b7bdd71da3603315e0e6a7b08503",
+      "sources": {
+        "docs/screenshots/parabola.png": [
+          155331,
+          "c43712de59fe06bffe9d0109a8c27a27e32f48db359f54d54c3fd75a793f9dd4"
+        ],
+        "docs/screenshots/critical.png": [
+          152694,
+          "cadbdd05f9f2e74be502b4905cee6f74f642696e67c56c17a0665a88e6bd0ff8"
+        ],
+        "docs/screenshots/symmetric.png": [
+          118591,
+          "85a26815e1609d422d9465d386fd7fa30388e99d3a4001949a022c309687497f"
+        ],
+        "docs/screenshots/normal.png": [
+          153325,
+          "31cf91140b09eb5dd9cbfa3975fa24294b1c24a09114d82c1660d2e00d3b7dd4"
+        ],
+        "docs/screenshots/series.png": [
+          173219,
+          "493806d51bec82ebe85f0971ca2c730e4db5ff81e5bdbd8b7c79d8962098f5f0"
+        ]
+      }
+    },
+    "kaoyan-english": {
+      "remote": "83e2040c3d3e2ac50cd89a9f4e01fb528b406a67",
+      "sources": {
+        "docs/screenshots/reading.png": [
+          249955,
+          "dbac7bac0984fee3afa560b3de3cbcac906be772bae0f0d90f7cc58d5e78f4a7"
+        ],
+        "docs/screenshots/question.png": [
+          225985,
+          "fe046bfc076d8713c491a6336a5cbb65d7e5f19f567ac848a392c011707af1d0"
+        ],
+        "docs/screenshots/review.png": [
+          190464,
+          "938af2fcf3bc45c9f25ffb8e5c57b71dcdf02c3943df873030f00760865dfc26"
+        ]
+      }
+    },
+    "kaoyan-politics": {
+      "remote": "06cbdbab448df23f2f63a8b6db68f6f8b1347ace",
+      "sources": {
+        "docs/screenshots/lesson.png": [
+          323345,
+          "ad89517c17972426138f24e7d3f2c816f71e262e5fef6eaf2fcca1e7c43f51e6"
+        ],
+        "docs/screenshots/recite.png": [
+          342420,
+          "c145a6c0224a8e95bd6e071fdb67f1ff3a5eb446a024bf274f4a8b100e75e793"
+        ],
+        "docs/screenshots/feedback.png": [
+          156585,
+          "1324d65412c7e7b522428ee7df72565ea5ac1aec8e097f2655b4185995630e3c"
+        ],
+        "docs/screenshots/score.png": [
+          159856,
+          "f990581fddd301334592aaf0c6a34b3c95e7066274a0c8cf8d2d779cfedcddfe"
+        ]
+      }
+    },
+    "chuya-lab": {
+      "remote": "13092e59575c0821c7611489d54779eec87a3f9c",
+      "sources": {
+        "docs/screenshots/retake.jpg": [
+          224746,
+          "8c6f552ced03cb7007141f72d14acce3da09af663ba121116e34323bb03fd3ce"
+        ],
+        "docs/screenshots/pixel.jpg": [
+          159811,
+          "5bc86c1b7554078a10788b529b6dcef3e946b27829c8528bfa30561e3ee7c2c1"
+        ],
+        "docs/screenshots/shift.jpg": [
+          155625,
+          "97b95a6ab7697b565115a25e4d0997d6e0c916409e81adbd34066db5337e5e72"
+        ],
+        "docs/screenshots/teaching.jpg": [
+          218392,
+          "da5605921913a67b68ceabc4e1af1645a480801c77c896aa2a59ded94d72aa9f"
+        ]
+      }
+    },
+    "fieldpost": {
+      "remote": "a356b09d51608d27e8e967f44b9055d5c90d080e",
+      "sources": {
+        "docs/screenshots/wheat.jpg": [
+          302824,
+          "bb59ec44a245d52ef6898f101995fac8f289f860b43ee0d8511294cb23923ba8"
+        ],
+        "docs/screenshots/compare-mac.png": [
+          4092780,
+          "b941207512c46255d7f2e0da847e96acd088e127c46d69f37cbca8f45ee9fd44"
+        ],
+        "docs/screenshots/bridge.jpg": [
+          290494,
+          "80fd21e0597dea7c00b8b88fa418fa9bd546e6f8eed13bcaabf8dd9540099734"
+        ],
+        "docs/screenshots/stamp.jpg": [
+          257136,
+          "78844f7c5cf593982dc82f89acc14a9d9d6f46d1c9ce749304e2569131f868ef"
+        ],
+        "docs/screenshots/ink.jpg": [
+          133589,
+          "2b41930e5fe6b065f10888f018de27c20552a432010f677e7cf84aa7f903d4b6"
+        ]
+      }
+    },
+    "aftertide": {
+      "remote": "3419b5c8332945c4f2613a8241fe259931c26453",
+      "sources": {
+        "docs/sailing.jpg": [
+          216991,
+          "4c72cac24f11e41578bf5de7d6928d0b18a62f8fa1388d4e39d0f9d3017a0af3"
+        ],
+        "docs/shoal.jpg": [
+          215524,
+          "b4a0ef6230123a0b79708ee115806a7a5f67a640ada4412a106d82eb3a4da77f"
+        ],
+        "docs/logbook.jpg": [
+          148892,
+          "842dc11f4dcbe9b957c6eab4c14d559802ecdb83139c928e002326cfae5ad8dd"
+        ],
+        "docs/moon.jpg": [
+          98968,
+          "02a61b86a600e8d2fd6fc61313f6f5ef34c46b58de4309c3af7995ca42f283c2"
+        ],
+        "docs/delta.jpg": [
+          220686,
+          "9188c54ec58f2e2c67fc86630571a70b2f42544fbb4cd731355e343ac03b0387"
+        ],
+        "docs/cut.jpg": [
+          127923,
+          "7e5df4696c6b65e90ec045087544288f28b6e28366cae3a91f599363f2c45459"
+        ],
+        "docs/eye.jpg": [
+          217662,
+          "becdb6ecd13976f386b6b8041e512feb002d966652119f4cd41d99a286ba982d"
+        ],
+        "docs/commerce.jpg": [
+          177623,
+          "59452d4310ed6c1b90262fb69aa30eb60c1f337e864bc8b1e6daf88ba19de578"
+        ],
+        "docs/voyage.jpg": [
+          210176,
+          "6485f6e2f20c298212aa6552d8769b4ba7dfd52d5039eed29fd9ef325813f70f"
+        ],
+        "docs/network.jpg": [
+          218026,
+          "e9e227f41f5f654880ad7daffec7f034e8b5d8238f825ec396c11f75c26e25fe"
+        ],
+        "docs/vision.jpg": [
+          72754,
+          "ee7d31ed5647872090fbeb69b301cddce68a63e757110296acd00815c824319a"
+        ]
+      }
+    },
+    "genesis-library": {
+      "remote": "8663700c717d8c84b49e6a370c48bbd24e10091d",
+      "sources": {
+        "docs-preview/shelf.jpg": [
+          142947,
+          "4a4d0ac649a7c561966559987423b716a66e931f1593452a3d83520c76a72bd9"
+        ],
+        "docs-preview/ripple.jpg": [
+          112874,
+          "4c061d197b5a772ad20ca51f1ef279a44d2f9a9ea5fff63454e17bb3181d5ecb"
+        ],
+        "docs-preview/group.jpg": [
+          101996,
+          "23a8e1204b987416d6662982fa82b917e322e13e7ab0a9b4295bca4c3afcb6c8"
+        ],
+        "docs-preview/terminal.jpg": [
+          99372,
+          "73bf9faf1d17c05550ebac730319c905c111b15f0af057ace7b1ef9feba7aeef"
+        ],
+        "docs-preview/screen.jpg": [
+          111311,
+          "46097ff6d6a64e9bf4d274b8e727a7d391697e084988e0da74a58a57b86514ec"
+        ],
+        "docs-preview/vision.jpg": [
+          170485,
+          "6a1e7204cd8e11841348223c972eb0cb4e4ace235fd06f58b23be5bb4bced55d"
+        ],
+        "docs-preview/model.jpg": [
+          188182,
+          "c94b84a0281667a58e476f9af94dc00aaac9818f408ad6693fd7dd43b94ca3ac"
+        ]
+      }
+    },
+    "computer-genesis": {
+      "remote": "c8f870731bd52b1872190ac857e39c01fc974976",
+      "sources": {
+        "docs-preview/screen.jpg": [
+          82807,
+          "ead989cdab511f5dfd6d1ab0538b52ba4ec44139abfc537f2e4de5fe3b08797a"
+        ],
+        "docs-preview/xor.jpg": [
+          122978,
+          "990cbf0b7ec6fd663da29a43907ed2c4e076d04989df56f04ddfcd811091a0fd"
+        ],
+        "docs-preview/slope.jpg": [
+          87073,
+          "a3d8c8b77e5f64026de545f68e122a56e21018059801f72c4c95e59c7242036a"
+        ],
+        "docs-preview/attention.jpg": [
+          96992,
+          "092924b76ca855367f766d03986fe8c36cf95fdc0acfbac8ee7511b3cec44785"
+        ]
+      }
+    },
+    "shufen-sucheng": {
+      "remote": "8c1011a3f45a14f8ab6de7efd74bfb8a1c10ef29",
+      "sources": {
+        "docs-preview/sum.jpg": [
+          52450,
+          "e9b68a13f3685f1e904fab4f980d870bb5fd4d116266bec32fd482e5a962e169"
+        ],
+        "docs-preview/route.jpg": [
+          160845,
+          "d2a81a9490cfdf77875eea00a5f5bc95f11cb628f580b1e7ff1c6e854b0ed78d"
+        ]
+      }
+    },
+    "know-the-world": {
+      "remote": "3a5c1e094091b58ea3bce8deb15381fc8bc5112a",
+      "sources": {
+        "docs-preview/screen.jpg": [
+          133191,
+          "21305eccd6b052988965fef4063c9f1cac225c6aa04ef93466624519d614f6fc"
+        ],
+        "docs-preview/search.jpg": [
+          75439,
+          "1a3b4297a582792f53e3a4ff5b665dd15fc35e0976a5e2bab2945706d7d169f0"
+        ],
+        "docs-preview/quiz.jpg": [
+          126182,
+          "962e7d4852a335c408710090868cf1f3cd0a2bd1f2005f0dae95128d8648b742"
+        ]
+      }
+    },
+    "career-ledger": {
+      "remote": "c5efe7db7f50579927e4f49d5e936b900f5634c9",
+      "sources": {
+        "docs-preview/screen.jpg": [
+          132800,
+          "d0c59c3fdd661211b3f5e0e94bc7b11e2c0df3cf2e49376eec035d18117a97ec"
+        ],
+        "docs-preview/setup.jpg": [
+          141626,
+          "cc3fabf139253a5afebb3e29e3a73fb85b630d888b6341e4f35562d68a712194"
+        ],
+        "docs-preview/degree.jpg": [
+          158279,
+          "5af9a67c8f705b7e50896037451424f8876713961c22cae0262486cf3139f86b"
+        ]
+      }
+    },
+    "lucid": {
+      "remote": "a75df3bb3fa06e1ae930274311759618591eb09e",
+      "sources": {
+        "docs/screenshots/landing.png": [
+          164517,
+          "c178e0d44b4b0e54af3c9c3d6d98ed37c0b2fb09fa7ce71022a0acd8c44133e9"
+        ],
+        "docs/screenshots/world.png": [
+          217374,
+          "c38059a395956f529c44965a3e1056e00fec3f473234ba768a1ec92999eb6956"
+        ],
+        "docs/screenshots/missing.png": [
+          199550,
+          "94c4a5f4f10457332238d010c1d07e2d321ffed0eb668e2bc450001cd8f4a5c6"
+        ],
+        "docs/screenshots/finance.png": [
+          253441,
+          "64a9fe1a00b0de4907615892a1011cf4d593ea25495632efcd73143560209e72"
+        ],
+        "docs/screenshots/consequences.png": [
+          150665,
+          "f99b8b348ba7c2f7a8a1c69c6e4ef0d04cf45effba0152422be7f873c97d9f71"
+        ]
+      }
+    },
+    "Damocles1-study": {
+      "remote": "ae27a5c6bac044d2d7c644db7c28184b8ca9be9c",
+      "sources": {
+        "docs/portfolio.css": [
+          7908,
+          "853a9098dc6c1b51e23b420af4e89ee67a85f5cfcf83f8a288ac31fa7a08b24a"
+        ],
+        "docs/cinema.css": [
+          1572,
+          "41d6ba76c9386de8768599cb407dbaaa9472eed3841eaa0e5ffdc83fbf865ca7"
+        ],
+        "docs/portfolio.js": [
+          2032,
+          "e3f4e229693ae00e33a028b40a14cda6caf412bb0cf370159282f3e4cc36cbd9"
+        ],
+        "docs/index.html": [
+          33685,
+          "960908b8af7fe4c83a6ab5d5bc07491c53e25d55e013ebe73aba16e909821087"
+        ],
+        "docs/in-action.html": [
+          6210,
+          "6eeddc94f26ac99f43712cbe65c7bd18a70984c0b38fcdb34cee927f9c2114ec"
+        ],
+        "docs/clips/vision.zh.vtt": [
+          752,
+          "46ac031a1cb5acff151721830ef2a812f8722c58673f24c5184344f6519cb96b"
+        ],
+        "docs/clips/vision.mp4": [
+          2160996,
+          "9f6a05fe2faca79c43d8a48b14e602fad1374ca5b15af319a2e229c3896e68a6"
+        ],
+        "docs/clips/review.zh.vtt": [
+          648,
+          "bec5a4a5c2a57a05d5c64c878f495c7c9efbc44282e5872cba92eddbc316ed7a"
+        ],
+        "docs/clips/review.mp4": [
+          2031583,
+          "c054b8a1731b9857a45d6186b070434f37395e5a6a15f696893da6d150ea4ac9"
+        ],
+        "docs/cinema.js": [
+          2335,
+          "6796e109d143d438e3460d99ea697d6214f27367f10ff76bb4a24315bfe45711"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "pcb-microvia": {
+      "images": [
+        {
+          "path": "docs/screenshots/rays.png",
+          "sha256": "c070d3354536593b7050cec2e50bffcfd366ac74c24bb8261c800bbf0d40bafb",
+          "natural": [
+            1360,
+            893
+          ],
+          "alt": "微孔边缘放大、半步加测点与两轮残差"
+        },
+        {
+          "path": "docs/screenshots/profile.png",
+          "sha256": "1f7d501c24369d7a8c42a9b29d9264c4cdaf3c683d762016f1619f95d122a5ba",
+          "natural": [
+            1220,
+            750
+          ],
+          "alt": "局部缺口的截线、亮度剖面和整孔判定"
+        },
+        {
+          "path": "docs/screenshots/capacity.png",
+          "sha256": "512955a66386c7378c37bd6b2296639d36c8938998d2e5103abfb0831fefd6b2",
+          "natural": [
+            1220,
+            972
+          ],
+          "alt": "16 块板的孔位队列，调到每板两个复判名额"
+        },
+        {
+          "path": "docs/screenshots/glare.png",
+          "sha256": "fc9638fd7e2443391a52945132e9e36d6cb553be2af0b985950bbc9892ed9f72",
+          "natural": [
+            1360,
+            827
+          ],
+          "alt": "反光好孔连续三帧都越过补查阈值，误入队列"
+        }
+      ]
+    },
+    "microsight": {
+      "images": [
+        {
+          "path": "docs/screenshots/shift.png",
+          "sha256": "c0f81a30a48903ef0e1fb2d47f45ebb346ff1e41f993af202878ed1f4738cc3a",
+          "natural": [
+            1280,
+            998
+          ],
+          "alt": "待测图向右移 7 像素、向上移 5 像素，两种方法分别给出 45 和 2 个候选框"
+        },
+        {
+          "path": "docs/screenshots/studio.png",
+          "sha256": "d3c664721367b3a0062b540edda88c6e13cc7556705e717ad1a2ecd80c78e65f",
+          "natural": [
+            1440,
+            900
+          ],
+          "alt": "本机工作台，批次里的一对合成图及两处亮暗变化"
+        },
+        {
+          "path": "docs/screenshots/compare.png",
+          "sha256": "f95c296433950b4a58e52cbfdb755be896aec0597046bdf8db164b846cd45b31",
+          "natural": [
+            1440,
+            900
+          ],
+          "alt": "差异显影页通过滑动分割线检查亮区"
+        },
+        {
+          "path": "docs/screenshots/faint.png",
+          "sha256": "f211d52dbdcf27fb5f677a8935adf897c3bd0b12df986ddfed44e5fdeb21e831",
+          "natural": [
+            1280,
+            789
+          ],
+          "alt": "同一处微弱亮度变化，阈值 35 未检出，阈值 17 检出"
+        },
+        {
+          "path": "docs/screenshots/second-light.png",
+          "sha256": "df05984375c5d2b749c24cb4bb748c482616289ca538f8709cbacea5c0e64e68",
+          "natural": [
+            1980,
+            1515
+          ],
+          "alt": "第二束光在第 02 块找回了 04 号焊点，右侧对照三种选点策略"
+        },
+        {
+          "path": "docs/screenshots/lab.png",
+          "sha256": "7307001ad59e57ce4eb23eb068b9d0351b63898dbc3ee2b89882d6fdbf992727",
+          "natural": [
+            1440,
+            900
+          ],
+          "alt": "几何实验室的六孔阵列，比较圆拟合和椭圆拟合"
+        },
+        {
+          "path": "docs/screenshots/edge.png",
+          "sha256": "ebd91e7fa9320324106b45c511064acaf282a58e569e6ca18fad22d5d76463e5",
+          "natural": [
+            1440,
+            900
+          ],
+          "alt": "边缘放大视图里的像素中心和取样轮廓"
+        }
+      ]
+    },
+    "qujing-vision": {
+      "images": [
+        {
+          "path": "docs/screenshots/detector.png",
+          "sha256": "cedf68b4e3a042897f79739236702ba58e8df287d654d9764ded835632236e77",
+          "natural": [
+            1360,
+            920
+          ],
+          "alt": "合成道路第 04 帧与本机 ONNX Runtime 检测结果并排对照"
+        },
+        {
+          "path": "docs/screenshots/tracking.png",
+          "sha256": "d9630a5f06ef0a7077762669e968c371f74caea65809ecb724bb902fc25ce91a",
+          "natural": [
+            1360,
+            956
+          ],
+          "alt": "合成序列第 29 帧，按跟踪号检查延迟回执与串车次数"
+        },
+        {
+          "path": "docs/screenshots/stream.png",
+          "sha256": "c4fd5dce8935e08ec62ec02fd585c7ec04f3e2197df8b36074e85e02e915359f",
+          "natural": [
+            1684,
+            702
+          ],
+          "alt": "Python 终端的越线、帧替换和过期结果测试"
+        },
+        {
+          "path": "docs/screenshots/transfer.png",
+          "sha256": "de00d52f18ba7d338c4125ce78dbd24e590bc35e6fe9478f97797da68bf8b812",
+          "natural": [
+            1360,
+            1052
+          ],
+          "alt": "收紧 PyTorch 与 ONNX 输出误差上限，逐行查看未通过记录"
+        }
+      ]
+    },
+    "drive-demo": {
+      "images": [
+        {
+          "path": "docs/images/gallery.jpg",
+          "sha256": "760f77b455ff8c398f1bfb015294d1ece280837737026fef2926b448754859f4",
+          "natural": [
+            1440,
+            955
+          ],
+          "alt": "止线实验导览，山路与落日下的驾驶模拟"
+        },
+        {
+          "path": "docs/images/cockpit.png",
+          "sha256": "7853d8ef2510ac081f6e54585d9e3c0e9016336d9e0bfc3ad0771f47e064c528",
+          "natural": [
+            1440,
+            940
+          ],
+          "alt": "止线驾驶台实机截图。左侧是驾驶席，右侧是同一时刻的规划路线、跟车和路缘骑手标注"
+        },
+        {
+          "path": "docs/images/decision.png",
+          "sha256": "6d23cff6e8f6cae5a21b7f6393d6000e3c53631df17b552d4d38ad08ab6d38b9",
+          "natural": [
+            1440,
+            940
+          ],
+          "alt": "弯道预减速示例。仿真时间 12.6 秒，右侧显示前方弯点、曲率限速和各项约束"
+        },
+        {
+          "path": "docs/images/prediction.png",
+          "sha256": "a161b2dce28372d0cb44062715b03f09cc6d41a27954dec46da1ecec337ccd0a",
+          "natural": [
+            423,
+            664
+          ],
+          "alt": "真实轨迹评测界面，片段 29 的两秒终点误差多了 6.762 米"
+        },
+        {
+          "path": "docs/images/optics-lens.png",
+          "sha256": "b854acd52c807aba94ae7aa1934ec956fcae12c07ca27199fc78d6ca963fc50c",
+          "natural": [
+            1160,
+            846
+          ],
+          "alt": "切到夜色，向右上拖动透镜，观察「光」字边缘的折射"
+        }
+      ]
+    },
+    "qishan": {
+      "images": [
+        {
+          "path": "assets/screenshots/terminal.png",
+          "sha256": "c5ddb3bdb5417de6104ad2dcea4795960340bccbccd2c852679189f975f7d125",
+          "natural": [
+            3000,
+            1776
+          ],
+          "alt": "栖山 Mac 预览，终端列出 aurora 的隐藏文件，右侧练习提示返回主目录"
+        },
+        {
+          "path": "assets/screenshots/alerts.png",
+          "sha256": "7ee1f638aea9e0173e97108d427b2886ed3e5dd17c80a1f91b2da16057eb3c0b",
+          "natural": [
+            2250,
+            1332
+          ],
+          "alt": "终端查出 W02 原始日志，右侧逐条比较编号"
+        },
+        {
+          "path": "assets/screenshots/proxy.png",
+          "sha256": "4dcb9361c20ae8f438b57c03a03c5a25959cd279aef9ecae3f59dc687a24e538",
+          "natural": [
+            1455,
+            1074
+          ],
+          "alt": "虚拟机房，Ubuntu 监听 8080，代理却把请求交给 8181"
+        },
+        {
+          "path": "assets/screenshots/python.png",
+          "sha256": "102df5ccaf7f1b904910c405b901219d12213fc5c477f2289284c93a27b43d7f",
+          "natural": [
+            1320,
+            1095
+          ],
+          "alt": "Python 练习台，把大于改为大于等于，同屏保留前后两次输出"
+        },
+        {
+          "path": "assets/screenshots/microvia.png",
+          "sha256": "0e657f824eda9ca44d7c5260ba10adafe28545654f87849b6b28bbb30067538c",
+          "natural": [
+            2250,
+            1332
+          ],
+          "alt": "微孔复判实验，测量线转过 3.75 度后穿过缺口，偏差曲线出现尖峰"
+        },
+        {
+          "path": "assets/screenshots/growth.png",
+          "sha256": "701acd6117abb58bc778724d919655555a43317cca327e52baac87477f76ab49",
+          "natural": [
+            1455,
+            1227
+          ],
+          "alt": "完成第一课后的路线页，正课走完一节，独立通过和换题通过仍为零"
+        }
+      ]
+    },
+    "moshi-ocr": {
+      "images": [
+        {
+          "path": "docs/home.png",
+          "sha256": "62e3fdeec69b7405c53a3bad200eef6df668e1cdc52f8217ae096d270f61d456",
+          "natural": [
+            1440,
+            900
+          ],
+          "alt": "墨识首页"
+        },
+        {
+          "path": "docs/review.png",
+          "sha256": "5e547f0ff3e24cc2e4317d8858d46949144b89062f3ae1c99b43d69d0b5bd24a",
+          "natural": [
+            1440,
+            1120
+          ],
+          "alt": "稿面复核与文章排版"
+        },
+        {
+          "path": "docs/character.png",
+          "sha256": "776e67501b706bc8f7017de43aceb6b97da3605e165eb4bda6404a72e7a42725",
+          "natural": [
+            1752,
+            806
+          ],
+          "alt": "单字复核，查看「风」的字形、候选和复读结果"
+        },
+        {
+          "path": "docs/merge.png",
+          "sha256": "8f8776275dbe2513bc46a2a91e30a4c59e78f6602cda089de79b6f57354f4692",
+          "natural": [
+            1389,
+            912
+          ],
+          "alt": "偏旁合读，核对原图和「妈」的候选结果"
+        }
+      ]
+    },
+    "studymate-search": {
+      "images": [
+        {
+          "path": "docs/screenshots/search.png",
+          "sha256": "ba21574233d1f833870b7bcc1c1eac70e9fe5cf5b65b4c60add342a86c99cdf6",
+          "natural": [
+            1920,
+            1305
+          ],
+          "alt": "串口读数检索结果，右侧列出每个词对首条分数的贡献"
+        },
+        {
+          "path": "docs/screenshots/source.png",
+          "sha256": "d12dda452a1898f1b7bafec038e413fdbd24049f4ddb6e857e49504aa177dbf2",
+          "natural": [
+            1920,
+            1305
+          ],
+          "alt": "串口通信原文，命中的段落和行号已标出"
+        },
+        {
+          "path": "docs/screenshots/refusal.png",
+          "sha256": "922c8656437c33e411ad86aa8a3706a97220278e48797060018835a016bd7a86",
+          "natural": [
+            1920,
+            1305
+          ],
+          "alt": "拒答示例，词表外占比和首条分数均未通过检索条件"
+        },
+        {
+          "path": "docs/screenshots/benchmark.png",
+          "sha256": "1dcd13557df7b67b2ce7b75a6f548dff90467289f970d45ef414c7a815eeb126",
+          "natural": [
+            1920,
+            1305
+          ],
+          "alt": "评测页筛选出四个误拒案例和一个应拒未拒的案例"
+        }
+      ]
+    },
+    "frame-queue-lab": {
+      "images": [
+        {
+          "path": "docs/screenshots/arrival.png",
+          "sha256": "be0e87a78ea712ec6a2056e5367d03d783169a317effebc6912a713092f11cc8",
+          "natural": [
+            1980,
+            1560
+          ],
+          "alt": "已选“完成数会变”，画面显示第三件到机前的排队情况和两组结果"
+        },
+        {
+          "path": "docs/screenshots/admission.png",
+          "sha256": "0f9fc1769c2c56af972fdd222ef061a4c3be820abce75b3e3d25d362a9df3da8",
+          "natural": [
+            1980,
+            1320
+          ],
+          "alt": "第 28 毫秒，A 先完成第一件，B 先收到第三件，右侧标出丢帧"
+        },
+        {
+          "path": "docs/screenshots/identities.png",
+          "sha256": "d6e4f006d8646021599f682ab8e15ed0447ee435b701e0cba24822c5ec018240",
+          "natural": [
+            1980,
+            1673
+          ],
+          "alt": "第 118 毫秒首次分歧，逐件表只保留 0012 和 0013"
+        },
+        {
+          "path": "docs/screenshots/recheck.png",
+          "sha256": "45909122e2815eb804703186ea3adc7140fe9e4707d808034ce4a38a57ffa533",
+          "natural": [
+            1980,
+            990
+          ],
+          "alt": "导入 Python 生成的回执，浏览器核对 200 组结果并列出两组容易忽略的例子"
+        }
+      ]
+    },
+    "kaoyan-408": {
+      "images": [
+        {
+          "path": "docs/screenshots/queue.png",
+          "sha256": "eeb67c367019a5cadd31dd323a1a0ca21592a64158123f19bd307691260520c7",
+          "natural": [
+            1479,
+            822
+          ],
+          "alt": "队列中已有五个元素，再次入队被拒绝。右侧显示两个指针和判满条件。"
+        },
+        {
+          "path": "docs/screenshots/paging.png",
+          "sha256": "8aa249e449b60d3cb108ccd930357d92a5c97ef47f2df263db9da3a88c149951",
+          "natural": [
+            1479,
+            821
+          ],
+          "alt": "页面置换第九步，访问页 2 触发缺页，FIFO 选中页 7 换出。"
+        },
+        {
+          "path": "docs/screenshots/review.png",
+          "sha256": "7236d03ff45735913970b83667b1cdd5f6f5514961f9b382296107a312e1d2f9",
+          "natural": [
+            1374,
+            1248
+          ],
+          "alt": "第一题误选 A 后展开核对，标记「指针含义记反」，可跳回模拟器验算。"
+        },
+        {
+          "path": "docs/screenshots/stats.png",
+          "sha256": "9939c28adb9fc9b08d6ddb7ef67f5720b7962d1beaaa9ac3120f3ace6853ad45",
+          "natural": [
+            1374,
+            1041
+          ],
+          "alt": "四次演示结算的正确率、两个待重做知识点和两种错因。"
+        },
+        {
+          "path": "docs/screenshots/reserve.png",
+          "sha256": "9a0338e83eb877f81ff7b1fd31a16746112d90dbb916eb83cbed254b482671e7",
+          "natural": [
+            1371,
+            1110
+          ],
+          "alt": "封存 2022 和 2024 两年后，四科章节练习共隐藏 94 项。"
+        }
+      ]
+    },
+    "math1-review-center": {
+      "images": [
+        {
+          "path": "docs/screenshots/parabola.png",
+          "sha256": "c43712de59fe06bffe9d0109a8c27a27e32f48db359f54d54c3fd75a793f9dd4",
+          "natural": [
+            1296,
+            1080
+          ],
+          "alt": "选择抛物线后，左边画出靠近原点的路径，右边显示不同参数对应的极限"
+        },
+        {
+          "path": "docs/screenshots/critical.png",
+          "sha256": "cadbdd05f9f2e74be502b4905cee6f74f642696e67c56c17a0665a88e6bd0ff8",
+          "natural": [
+            1296,
+            1080
+          ],
+          "alt": "变阶路径参数为 3.10，采样表的末项为 6.30957，解析结果为正无穷"
+        },
+        {
+          "path": "docs/screenshots/symmetric.png",
+          "sha256": "85a26815e1609d422d9465d386fd7fa30388e99d3a4001949a022c309687497f",
+          "natural": [
+            1296,
+            915
+          ],
+          "alt": "选择实对称矩阵并吸附到特征方向，左边比较向量，右边显示单位圆变形"
+        },
+        {
+          "path": "docs/screenshots/normal.png",
+          "sha256": "31cf91140b09eb5dd9cbfa3975fa24294b1c24a09114d82c1660d2e00d3b7dd4",
+          "natural": [
+            1296,
+            924
+          ],
+          "alt": "正态分布标准化前后，两张图的阴影面积均约为 0.818595"
+        },
+        {
+          "path": "docs/screenshots/series.png",
+          "sha256": "493806d51bec82ebe85f0971ca2c730e4db5ff81e5bdbd8b7c79d8962098f5f0",
+          "natural": [
+            1296,
+            927
+          ],
+          "alt": "级数实验台列出六种增长速度，选中对数项后显示积分判别的推导"
+        }
+      ]
+    },
+    "kaoyan-english": {
+      "images": [
+        {
+          "path": "docs/screenshots/reading.png",
+          "sha256": "dbac7bac0984fee3afa560b3de3cbcac906be772bae0f0d90f7cc58d5e78f4a7",
+          "natural": [
+            1770,
+            1199
+          ],
+          "alt": "点 frame 显示右栏语境词卡，展开第一段译文，第二段仍然保留英文"
+        },
+        {
+          "path": "docs/screenshots/question.png",
+          "sha256": "fe046bfc076d8713c491a6336a5cbb65d7e5f19f567ac848a392c011707af1d0",
+          "natural": [
+            1770,
+            1169
+          ],
+          "alt": "选择 A 后，页面标出正确选项 B，解释时间顺序，并提供回到第 1 段的链接与错因标签"
+        },
+        {
+          "path": "docs/screenshots/review.png",
+          "sha256": "938af2fcf3bc45c9f25ffb8e5c57b71dcdf02c3943df873030f00760865dfc26",
+          "natural": [
+            1770,
+            1175
+          ],
+          "alt": "两次试答分别记录定位错误和过度推断，复盘页列出每题原句，可直接重读或再次作答"
+        }
+      ]
+    },
+    "kaoyan-politics": {
+      "images": [
+        {
+          "path": "docs/screenshots/lesson.png",
+          "sha256": "ad89517c17972426138f24e7d3f2c816f71e262e5fef6eaf2fcca1e7c43f51e6",
+          "natural": [
+            1470,
+            1181
+          ],
+          "alt": "图书馆案例讲义和本节三题，完成练习后返回，单选、多选和整节都显示勾号"
+        },
+        {
+          "path": "docs/screenshots/recite.png",
+          "sha256": "c145a6c0224a8e95bd6e071fdb67f1ff3a5eb446a024bf274f4a8b100e75e793",
+          "natural": [
+            1470,
+            1401
+          ],
+          "alt": "打开背诵模式后，四处关键词已揭开两处，底部面板还能按颜色调整遮挡范围"
+        },
+        {
+          "path": "docs/screenshots/feedback.png",
+          "sha256": "1324d65412c7e7b522428ee7df72565ea5ac1aec8e097f2655b4185995630e3c",
+          "natural": [
+            1470,
+            1064
+          ],
+          "alt": "第 1 题误选 A，解析提示还缺少对照条件，下方链接可回到对应小节"
+        },
+        {
+          "path": "docs/screenshots/score.png",
+          "sha256": "f990581fddd301334592aaf0c6a34b3c95e7066274a0c8cf8d2d779cfedcddfe",
+          "natural": [
+            1470,
+            1056
+          ],
+          "alt": "模考交卷后显示答对两道单选、多选漏选，得分为 2 分，满分 4 分"
+        }
+      ]
+    },
+    "stopline-junction": {
+      "images": [
+        {
+          "path": "docs/screenshots/moon-bay.jpg",
+          "sha256": "d9c6501d25cdf9033cf1868e0b46b2455d6cad5faf3591feec82ffd1672ff61b",
+          "natural": [
+            1400,
+            960
+          ],
+          "alt": "救援优先场景，主视图、等待统计和两轮灯时位于同一屏"
+        },
+        {
+          "path": "docs/screenshots/pair.jpg",
+          "sha256": "736541eff0b2294a947fabbad2ca6236b376be157999dbd648b00768215f00df",
+          "natural": [
+            1400,
+            960
+          ],
+          "alt": "相邻两帧显示同一辆救护车，候选框与优先请求的处理却不同"
+        },
+        {
+          "path": "docs/screenshots/tracking.jpg",
+          "sha256": "33cdce5233dff0edaa3f11e363616e2d83bd833cf630b23fab15034aa0d8d9c0",
+          "natural": [
+            1400,
+            960
+          ],
+          "alt": "切换到俯视相机与候选框，对照四次越线的时刻"
+        },
+        {
+          "path": "docs/screenshots/budget.jpg",
+          "sha256": "46c5228d95b3f329cc5ecbc48f0973a5d2077b24d952bcdeae0ef2b7006f7dcf",
+          "natural": [
+            1400,
+            960
+          ],
+          "alt": "把预算调到三秒，显示选档表与步长三各起点的耗时"
+        }
+      ]
+    },
+    "chuya-lab": {
+      "images": [
+        {
+          "path": "docs/screenshots/retake.jpg",
+          "sha256": "8c6f552ced03cb7007141f72d14acce3da09af663ba121116e34323bb03fd3ce",
+          "natural": [
+            1360,
+            952
+          ],
+          "alt": "第 25 号地图，小芽停在 11 号格，向下的指示正对石头"
+        },
+        {
+          "path": "docs/screenshots/pixel.jpg",
+          "sha256": "5bc86c1b7554078a10788b529b6dcef3e946b27829c8528bfa30561e3ee7c2c1",
+          "natural": [
+            1360,
+            952
+          ],
+          "alt": "逐像素对照 16 乘 16 的原照、二值图和模板，查看各方向得分"
+        },
+        {
+          "path": "docs/screenshots/shift.jpg",
+          "sha256": "97b95a6ab7697b565115a25e4d0997d6e0c916409e81adbd34066db5337e5e72",
+          "natural": [
+            1360,
+            952
+          ],
+          "alt": "把相机持续偏转，重新核对五种策略的到达、误读和耗电"
+        },
+        {
+          "path": "docs/screenshots/teaching.jpg",
+          "sha256": "da5605921913a67b68ceabc4e1af1645a480801c77c896aa2a59ded94d72aa9f",
+          "natural": [
+            1360,
+            952
+          ],
+          "alt": "把时间拖到第五步，逐项查看该格上下左右的动作价值"
+        }
+      ]
+    },
+    "shouqi": {
+      "images": [
+        {
+          "path": "docs/screenshots/example.jpg",
+          "sha256": "471c23d46ee8f1c8badfbbfa88faa8d5369ccff9cb2cec0d2f410362838ce45b",
+          "natural": [
+            1280,
+            935
+          ],
+          "alt": "合成名单和四份文件，待核对、重名和缺交分开列出"
+        },
+        {
+          "path": "docs/screenshots/preview.jpg",
+          "sha256": "8acb115963bcdd93b68f2322ec58c9ba39b6e87654cd7a9510cbf13d78a42bc4",
+          "natural": [
+            1280,
+            935
+          ],
+          "alt": "预览收到的文件，检查路径、大小、匹配情况，再决定是否加入"
+        },
+        {
+          "path": "docs/screenshots/verify.jpg",
+          "sha256": "ae54e952e97bff21e590db6e514fe9ed642108de5f12ae3e055ccd04fc8d10ad",
+          "natural": [
+            1280,
+            935
+          ],
+          "alt": "在两个同名候选人之间输入 0009 查找对应的编号"
+        },
+        {
+          "path": "docs/screenshots/matched.jpg",
+          "sha256": "c0b2609382f49577da87b12bf0c0e22fba807f1220a387dc73bad219e7eca92b",
+          "natural": [
+            1280,
+            935
+          ],
+          "alt": "确认归属后已对上四人，还缺八人"
+        }
+      ]
+    },
+    "fieldpost": {
+      "images": [
+        {
+          "path": "docs/screenshots/wheat.jpg",
+          "sha256": "bb59ec44a245d52ef6898f101995fac8f289f860b43ee0d8511294cb23923ba8",
+          "natural": [
+            1440,
+            950
+          ],
+          "alt": "寄景漫游，麦田与柏树和画面右上方的取景邮票"
+        },
+        {
+          "path": "docs/screenshots/compare-mac.png",
+          "sha256": "b941207512c46255d7f2e0da847e96acd088e127c46d69f37cbca8f45ee9fd44",
+          "natural": [
+            2760,
+            1720
+          ],
+          "alt": "Mac 原生双画对照窗口，日本桥与八桥图屏风"
+        },
+        {
+          "path": "docs/screenshots/bridge.jpg",
+          "sha256": "80fd21e0597dea7c00b8b88fa418fa9bd546e6f8eed13bcaabf8dd9540099734",
+          "natural": [
+            1440,
+            950
+          ],
+          "alt": "浏览器切换到叠看，拖动分界线比较两幅画的构图"
+        },
+        {
+          "path": "docs/screenshots/stamp.jpg",
+          "sha256": "78844f7c5cf593982dc82f89acc14a9d9d6f46d1c9ce749304e2569131f868ef",
+          "natural": [
+            1440,
+            950
+          ],
+          "alt": "选中小麦局部，调整取景框，右侧同步更新邮票"
+        },
+        {
+          "path": "docs/screenshots/ink.jpg",
+          "sha256": "2b41930e5fe6b065f10888f018de27c20552a432010f677e7cf84aa7f903d4b6",
+          "natural": [
+            1440,
+            950
+          ],
+          "alt": "编辑一张以归棹册为底的示例竖笺，右侧可选竖排字与纸色"
+        }
+      ]
+    },
+    "aftertide": {
+      "images": [
+        {
+          "path": "docs/sailing.jpg",
+          "sha256": "4c72cac24f11e41578bf5de7d6928d0b18a62f8fa1388d4e39d0f9d3017a0af3",
+          "natural": [
+            1280,
+            760
+          ],
+          "alt": "雾渡的红帆船、救援目标和右上角正在学习的白鹭"
+        },
+        {
+          "path": "docs/shoal.jpg",
+          "sha256": "b4a0ef6230123a0b79708ee115806a7a5f67a640ada4412a106d82eb3a4da77f",
+          "natural": [
+            1280,
+            760
+          ],
+          "alt": "日汊的三枚漂蚌，白鹭在右上角标出自己的选择"
+        },
+        {
+          "path": "docs/logbook.jpg",
+          "sha256": "842dc11f4dcbe9b957c6eab4c14d559802ecdb83139c928e002326cfae5ad8dd",
+          "natural": [
+            1220,
+            760
+          ],
+          "alt": "符号页，输入、组号、预测、结果和缺口变化"
+        },
+        {
+          "path": "docs/moon.jpg",
+          "sha256": "02a61b86a600e8d2fd6fc61313f6f5ef34c46b58de4309c3af7995ca42f283c2",
+          "natural": [
+            900,
+            640
+          ],
+          "alt": "月汊的两步工具与当时的解释"
+        },
+        {
+          "path": "docs/delta.jpg",
+          "sha256": "9188c54ec58f2e2c67fc86630571a70b2f42544fbb4cd731355e343ac03b0387",
+          "natural": [
+            1360,
+            810
+          ],
+          "alt": "分层水路、三艘商船与可拆装闸门"
+        },
+        {
+          "path": "docs/cut.jpg",
+          "sha256": "7e5df4696c6b65e90ec045087544288f28b6e28366cae3a91f599363f2c45459",
+          "natural": [
+            1190,
+            760
+          ],
+          "alt": "试封南埠，观察共享同一出口的两条路线"
+        },
+        {
+          "path": "docs/eye.jpg",
+          "sha256": "becdb6ecd13976f386b6b8041e512feb002d966652119f4cd41d99a286ba982d",
+          "natural": [
+            1220,
+            760
+          ],
+          "alt": "白鹭号、救援船和左侧的实飞取景窗"
+        },
+        {
+          "path": "docs/commerce.jpg",
+          "sha256": "59452d4310ed6c1b90262fb69aa30eb60c1f337e864bc8b1e6daf88ba19de578",
+          "natural": [
+            1220,
+            800
+          ],
+          "alt": "四港库存、义仓缺口、价格与五程清单"
+        },
+        {
+          "path": "docs/voyage.jpg",
+          "sha256": "6485f6e2f20c298212aa6552d8769b4ba7dfd52d5039eed29fd9ef325813f70f",
+          "natural": [
+            1360,
+            810
+          ],
+          "alt": "船队推演与学习记录"
+        },
+        {
+          "path": "docs/network.jpg",
+          "sha256": "e9e227f41f5f654880ad7daffec7f034e8b5d8238f825ec396c11f75c26e25fe",
+          "natural": [
+            1360,
+            810
+          ],
+          "alt": "无面市的最小点割"
+        },
+        {
+          "path": "docs/vision.jpg",
+          "sha256": "ee7d31ed5647872090fbeb69b301cddce68a63e757110296acd00815c824319a",
+          "natural": [
+            1180,
+            790
+          ],
+          "alt": "遮挡中间图块后观察三类预测概率"
+        }
+      ]
+    },
+    "hinge-lab": {
+      "images": [
+        {
+          "path": "docs/screenshots/arrival.jpg",
+          "sha256": "e8cc5d336df9e857582f46534d28b8cac066e110c9db53ce31f13c1222329b4a",
+          "natural": [
+            1280,
+            900
+          ],
+          "alt": "洄湾夜场，18 时 07 分出发，18 时 16 分才到码头"
+        },
+        {
+          "path": "docs/screenshots/blocked.jpg",
+          "sha256": "6958875cd027bc3a04588b76020925e19a80f00d68cd6dfb62a6980d299c3155",
+          "natural": [
+            1280,
+            900
+          ],
+          "alt": "关掉中门，能通行的路径归零"
+        },
+        {
+          "path": "docs/screenshots/glare.jpg",
+          "sha256": "8264935b3e13029bb0addf7dce9bcd6815875b4f901822a1bbe1607eb17a4b15",
+          "natural": [
+            1280,
+            900
+          ],
+          "alt": "侧光下的 3 号和 6 号试片分别为 38 和 55"
+        },
+        {
+          "path": "docs/screenshots/ticket.jpg",
+          "sha256": "c2ac58ba709c66db3c408bcb924d4fa48688be79e8e903e9980774be2f110c2a",
+          "natural": [
+            1280,
+            900
+          ],
+          "alt": "渡口里先预览另一张票，再决定是否采用"
+        }
+      ]
+    },
+    "genesis-library": {
+      "images": [
+        {
+          "path": "docs-preview/shelf.jpg",
+          "sha256": "4a4d0ac649a7c561966559987423b716a66e931f1593452a3d83520c76a72bd9",
+          "natural": [
+            1420,
+            1016
+          ],
+          "alt": "创世书房首页，搜索框、五组书架和八部计算机系列"
+        },
+        {
+          "path": "docs-preview/ripple.jpg",
+          "sha256": "4c061d197b5a772ad20ca51f1ef279a44d2f9a9ea5fff63454e17bb3181d5ecb",
+          "natural": [
+            1280,
+            943
+          ],
+          "alt": "十六位加法器正在逐位传递进位，高位用问号表示结果还没到达"
+        },
+        {
+          "path": "docs-preview/group.jpg",
+          "sha256": "23a8e1204b987416d6662982fa82b917e322e13e7ab0a9b4295bca4c3afcb6c8",
+          "natural": [
+            1280,
+            930
+          ],
+          "alt": "《表》里的 SQL 查询，选择平均分超过 12 的人，停在分组这一步"
+        },
+        {
+          "path": "docs-preview/terminal.jpg",
+          "sha256": "73bf9faf1d17c05550ebac730319c905c111b15f0af057ace7b1ef9feba7aeef",
+          "natural": [
+            1220,
+            914
+          ],
+          "alt": "回车的管道练习，筛出日志里的 ERROR，再数有多少行"
+        },
+        {
+          "path": "docs-preview/screen.jpg",
+          "sha256": "46097ff6d6a64e9bf4d274b8e727a7d391697e084988e0da74a58a57b86514ec",
+          "natural": [
+            1260,
+            894
+          ],
+          "alt": "激光与雷达两条钟形曲线，以及合成后更窄的黑色曲线"
+        },
+        {
+          "path": "docs-preview/vision.jpg",
+          "sha256": "6a1e7204cd8e11841348223c972eb0cb4e4ace235fd06f58b23be5bb4bced55d",
+          "natural": [
+            1300,
+            958
+          ],
+          "alt": "持续反光的三帧合成孔图，检查一个好孔怎样进入复判队列"
+        },
+        {
+          "path": "docs-preview/model.jpg",
+          "sha256": "c94b84a0281667a58e476f9af94dc00aaac9818f408ad6693fd7dd43b94ca3ac",
+          "natural": [
+            1300,
+            1010
+          ],
+          "alt": "24 行导出记录，选中第 21 行，查看收紧容差后的差异"
+        }
+      ]
+    },
+    "computer-genesis": {
+      "images": [
+        {
+          "path": "docs-preview/screen.jpg",
+          "sha256": "ead989cdab511f5dfd6d1ab0538b52ba4ec44139abfc537f2e4de5fe3b08797a",
+          "natural": [
+            1230,
+            867
+          ],
+          "alt": "四位加法器的开关与进位灯，七加一得到八"
+        },
+        {
+          "path": "docs-preview/xor.jpg",
+          "sha256": "990cbf0b7ec6fd663da29a43907ed2c4e076d04989df56f04ddfcd811091a0fd",
+          "natural": [
+            1240,
+            918
+          ],
+          "alt": "两个隐藏神经元划出两条边界，橙色落在中间"
+        },
+        {
+          "path": "docs-preview/slope.jpg",
+          "sha256": "a3d8c8b77e5f64026de545f68e122a56e21018059801f72c4c95e59c7242036a",
+          "natural": [
+            1240,
+            918
+          ],
+          "alt": "梯度下降从右侧走了三十步，轨迹留在曲线上"
+        },
+        {
+          "path": "docs-preview/attention.jpg",
+          "sha256": "092924b76ca855367f766d03986fe8c36cf95fdc0acfbac8ee7511b3cec44785",
+          "natural": [
+            1240,
+            918
+          ],
+          "alt": "把句尾改成因为它太宽了，观察不同词获得的注意力"
+        }
+      ]
+    },
+    "shufen-sucheng": {
+      "images": [
+        {
+          "path": "docs-preview/sum.jpg",
+          "sha256": "e9b68a13f3685f1e904fab4f980d870bb5fd4d116266bec32fd482e5a962e169",
+          "natural": [
+            570,
+            549
+          ],
+          "alt": "和式极限的实际交互视图，二十三个窄矩形逼近曲线下面积"
+        },
+        {
+          "path": "docs-preview/route.jpg",
+          "sha256": "d2a81a9490cfdf77875eea00a5f5bc95f11cb628f580b1e7ff1c6e854b0ed78d",
+          "natural": [
+            1340,
+            883
+          ],
+          "alt": "十四天路线中前两天已点完成，后续练习仍可打开"
+        }
+      ]
+    },
+    "know-the-world": {
+      "images": [
+        {
+          "path": "docs-preview/screen.jpg",
+          "sha256": "21305eccd6b052988965fef4063c9f1cac225c6aa04ef93466624519d614f6fc",
+          "natural": [
+            1300,
+            885
+          ],
+          "alt": "机会成本词条，把一天里的时间分给几件不同的事"
+        },
+        {
+          "path": "docs-preview/search.jpg",
+          "sha256": "1a3b4297a582792f53e3a4ff5b665dd15fc35e0976a5e2bab2945706d7d169f0",
+          "natural": [
+            1300,
+            885
+          ],
+          "alt": "检索成本，几个卷里的相关词条出现在一起"
+        },
+        {
+          "path": "docs-preview/quiz.jpg",
+          "sha256": "962e7d4852a335c408710090868cf1f3cd0a2bd1f2005f0dae95128d8648b742",
+          "natural": [
+            1300,
+            885
+          ],
+          "alt": "第一道题选择后，页面并列标出原选项、参考项和解析"
+        }
+      ]
+    },
+    "career-ledger": {
+      "images": [
+        {
+          "path": "docs-preview/screen.jpg",
+          "sha256": "d0c59c3fdd661211b3f5e0e94bc7b11e2c0df3cf2e49376eec035d18117a97ec",
+          "natural": [
+            1380,
+            932
+          ],
+          "alt": "上海大厂本科与硕士、苏州公务员本科的三条净资产曲线"
+        },
+        {
+          "path": "docs-preview/setup.jpg",
+          "sha256": "cc3fabf139253a5afebb3e29e3a73fb85b630d888b6341e4f35562d68a712194",
+          "natural": [
+            1380,
+            932
+          ],
+          "alt": "选中读研方案，三条路线的岗位、城市和学历都可以单独改"
+        },
+        {
+          "path": "docs-preview/degree.jpg",
+          "sha256": "5af9a67c8f705b7e50896037451424f8876713961c22cae0262486cf3139f86b",
+          "natural": [
+            1380,
+            932
+          ],
+          "alt": "表格列出入职年龄、到手收入和追平本科的时间"
+        }
+      ]
+    },
+    "lucid": {
+      "images": [
+        {
+          "path": "docs/screenshots/landing.png",
+          "sha256": "c178e0d44b4b0e54af3c9c3d6d98ed37c0b2fb09fa7ce71022a0acd8c44133e9",
+          "natural": [
+            2160,
+            1440
+          ],
+          "alt": "清醒首页，进入完整世界和五分钟故事的两个入口"
+        },
+        {
+          "path": "docs/screenshots/world.png",
+          "sha256": "c38059a395956f529c44965a3e1056e00fec3f473234ba768a1ec92999eb6956",
+          "natural": [
+            1989,
+            1370
+          ],
+          "alt": "世界地图，决策室四周分布价格、资本、风险、杠杆、迷雾、合同、谈判、博弈与信号九个区域"
+        },
+        {
+          "path": "docs/screenshots/missing.png",
+          "sha256": "94c4a5f4f10457332238d010c1d07e2d321ffed0eb668e2bc450001cd8f4a5c6",
+          "natural": [
+            1989,
+            1496
+          ],
+          "alt": "免费试用的第二层透视，对照默认续费、后续价格、取消条件与数据可携带性"
+        },
+        {
+          "path": "docs/screenshots/finance.png",
+          "sha256": "64a9fe1a00b0de4907615892a1011cf4d593ea25495632efcd73143560209e72",
+          "natural": [
+            2160,
+            2003
+          ],
+          "alt": "复利实验将时间调到 21 年，对照两种增长路径与每一阶段的数值"
+        },
+        {
+          "path": "docs/screenshots/consequences.png",
+          "sha256": "f99b8b348ba7c2f7a8a1c69c6e4ef0d04cf45effba0152422be7f873c97d9f71",
+          "natural": [
+            1989,
+            1424
+          ],
+          "alt": "合作案例并排比较进入合作、暂不承诺两条路径的近期、中期和长期影响"
+        }
+      ]
+    }
+  }
+}

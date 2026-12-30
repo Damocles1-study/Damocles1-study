@@ -2,3 +2,7 @@
 Thumbs.db
 /replays-*/
 node_modules/
+/Portfolio-Offline-*.zip
+/SHA256SUMS.txt
+/作品集/
+__pycache__/
