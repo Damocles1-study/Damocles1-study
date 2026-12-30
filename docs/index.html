@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Damocles1-study · 个人作品集</title>
+<meta name="description" content="从一张图里找出问题。看 PCB 微孔复判、车辆检测、三维仿真和我在日常使用的工具。22 个可体验或下载的个人项目。">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="portfolio.css">
+<script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#catalog">跳到全部作品</a>
+<header class="mast wrap">
+  <h1><a href="#top">Damocles1-study</a><span>个人作品集</span></h1>
+  <nav aria-label="站点"><a href="#catalog">全部作品 <b>22</b></a><a href="https://github.com/Damocles1-study">GitHub ↗</a></nav>
+</header>
+<main>
+<section aria-label="六件精选" class="wrap featured">
+  <div class="slides"><section class="slide" id="selected-0" aria-labelledby="select-0" >
+  <div class="copy">
+    <div class="kicker"><b>01</b><span></span>机器视觉</div>
+    <h2>微孔复判</h2>
+    <p class="ask">如果缺口刚好落在两条测量线之间，程序会把坏孔当成好孔吗？</p>
+    <p class="lead">在 80 × 80 的合成灰度图上转动测量方向。先看边缘残差，再决定哪些孔该交给人复查。</p>
+    <p class="stack">Python · C11 · ctypes</p>
+    <div class="actions"><a href="https://damocles1-study.github.io/pcb-microvia/#angle" class="primary">转动测量线</a>
+<a href="https://github.com/Damocles1-study/pcb-microvia" class="">GitHub 源码</a>
+<a href="https://github.com/Damocles1-study/pcb-microvia/releases/download/v1.0.0-demo/pcb-microvia-demo.zip" class="">离线实验</a></div>
+  </div>
+  <figure><a href="https://damocles1-study.github.io/pcb-microvia/#angle"><img src="screenshots/pcb-microvia.png" alt="微孔边缘放大、半步加测点与两轮残差" width="1360" height="893" fetchpriority="high"></a><figcaption>微孔边缘放大、半步加测点与两轮残差</figcaption></figure>
+</section><section class="slide" id="selected-1" aria-labelledby="select-1" hidden>
+  <div class="copy">
+    <div class="kicker"><b>02</b><span></span>机器视觉</div>
+    <h2>微鉴</h2>
+    <p class="ask">一块只改了两处的板，为什么会多出 45 个框？</p>
+    <p class="lead">把同一张合成 PCB 模板平移对齐，切换差分结果。浏览器回放已计算的样本，处理自己的图需要本机工作台。</p>
+    <p class="stack">OpenCV · FastAPI · React</p>
+    <div class="actions"><a href="https://damocles1-study.github.io/microsight/#shift" class="primary">切换配准结果</a>
+<a href="https://github.com/Damocles1-study/microsight" class="">GitHub 源码</a>
+<a href="https://github.com/Damocles1-study/microsight/releases/download/v1.0.0-demo/microsight-demo.zip" class="">回放包</a></div>
+  </div>
+  <figure><a href="https://damocles1-study.github.io/microsight/#shift"><img src="screenshots/microsight.png" alt="待测图向右移 7 像素、向上移 5 像素，两种方法分别给出 45 和 2 个候选框" width="1280" height="998" loading="lazy" decoding="async"></a><figcaption>待测图向右移 7 像素、向上移 5 像素，两种方法分别给出 45 和 2 个候选框</figcaption></figure>
+</section><section class="slide" id="selected-2" aria-labelledby="select-2" hidden>
+  <div class="copy">
+    <div class="kicker"><b>03</b><span></span>机器视觉</div>
+    <h2>取景</h2>
+    <p class="ask">画面里有 17 个车体投影，检测器为什么只找到 11 个？</p>
+    <p class="lead">先在第 04 帧叠加合成标注，再看遮挡和小目标。导出实验另列本机 CPU 上的张量、分数和坐标差。</p>
+    <p class="stack">PyTorch · ONNX Runtime</p>
+    <div class="actions"><a href="https://damocles1-study.github.io/qujing-vision/#104" class="primary">检查第 04 帧</a>
+<a href="https://github.com/Damocles1-study/qujing-vision" class="">GitHub 源码</a>
+<a href="https://github.com/Damocles1-study/qujing-vision/releases/download/v1.0.0-demo/qujing-vision-demo.zip" class="">演示包</a></div>
+  </div>
+  <figure><a href="https://damocles1-study.github.io/qujing-vision/#104"><img src="screenshots/qujing-vision.png" alt="合成道路第 04 帧与本机 ONNX Runtime 检测结果并排对照" width="1360" height="920" loading="lazy" decoding="async"></a><figcaption>合成道路第 04 帧与本机 ONNX Runtime 检测结果并排对照</figcaption></figure>
+</section><section class="slide" id="selected-3" aria-labelledby="select-3" hidden>
+  <div class="copy">
+    <div class="kicker"><b>04</b><span></span>仿真与模型</div>
+    <h2>止线</h2>
+    <p class="ask">车还没进弯，谁让它开始减速？</p>
+    <p class="lead">在仿真里暂停，再把驾驶视角、路线和约束放到同一时刻看。实采交通轨迹用于离线复算预测误差。</p>
+    <p class="stack">TypeScript · Three.js</p>
+    <div class="actions"><a href="https://damocles1-study.github.io/drive-demo/?demo=1" class="primary">进入驾驶台</a>
+<a href="https://github.com/Damocles1-study/drive-demo" class="">GitHub 源码</a>
+<a href="https://codeload.github.com/Damocles1-study/drive-demo/zip/refs/heads/main" class="">源码 ZIP</a></div>
+  </div>
+  <figure><a href="https://damocles1-study.github.io/drive-demo/?demo=1"><img src="screenshots/drive-demo.png" alt="止线驾驶台实机截图。左侧是驾驶席，右侧是同一时刻的规划路线、跟车和路缘骑手标注" width="1440" height="940" loading="lazy" decoding="async"></a><figcaption>止线驾驶台实机截图。左侧是驾驶席，右侧是同一时刻的规划路线、跟车和路缘骑手标注</figcaption></figure>
+</section><section class="slide" id="selected-4" aria-labelledby="select-4" hidden>
+  <div class="copy">
+    <div class="kicker"><b>05</b><span></span>个人工具</div>
+    <h2>栖山</h2>
+    <p class="ask">服务明明开着，为什么请求没有抵达？</p>
+    <p class="lead">从一条错误日志查起。对照服务监听的端口和代理配置，换一道题重做。练习运行在模拟环境里，不会修改真实系统。</p>
+    <p class="stack">JavaScript · Swift · Android</p>
+    <div class="actions"><a href="https://damocles1-study.github.io/qishan/#room" class="primary">试一次排障</a>
+<a href="https://github.com/Damocles1-study/qishan" class="">GitHub 源码</a>
+<a href="https://github.com/Damocles1-study/qishan/releases/tag/v5.4.1-preview.1" class="">三端预览</a></div>
+  </div>
+  <figure><a href="https://damocles1-study.github.io/qishan/#room"><img src="screenshots/qishan.png" alt="虚拟机房，Ubuntu 监听 8080，代理却把请求交给 8181" width="1455" height="1074" loading="lazy" decoding="async"></a><figcaption>虚拟机房，Ubuntu 监听 8080，代理却把请求交给 8181</figcaption></figure>
+</section><section class="slide" id="selected-5" aria-labelledby="select-5" hidden>
+  <div class="copy">
+    <div class="kicker"><b>06</b><span></span>机器视觉</div>
+    <h2>墨识 OCR</h2>
+    <p class="ask">手写字被拆成两个偏旁，怎么交回给人判断？</p>
+    <p class="lead">在 Apple 芯片 Mac 上离线识别。对照原稿复核单字、合读偏旁、排除删除线，再把修订过的正文导出为 Word。</p>
+    <p class="stack">Python · ONNX Runtime · Swift</p>
+    <div class="actions"><a href="https://github.com/Damocles1-study/moshi-ocr" class="primary">看复核过程</a>
+<a href="https://github.com/Damocles1-study/moshi-ocr/releases/tag/v1.1.0" class="">Mac 下载</a></div>
+  </div>
+  <figure><a href="https://github.com/Damocles1-study/moshi-ocr"><img src="screenshots/moshi-ocr.png" alt="单字复核，查看「风」的字形、候选和复读结果" width="1752" height="806" loading="lazy" decoding="async"></a><figcaption>单字复核，查看「风」的字形、候选和复读结果</figcaption></figure>
+</section></div>
+  <div class="switches" role="group" aria-label="选择一件作品" hidden><button id="select-0" aria-controls="selected-0" aria-pressed="true"><span>01</span>微孔复判</button><button id="select-1" aria-controls="selected-1" aria-pressed="false"><span>02</span>微鉴</button><button id="select-2" aria-controls="selected-2" aria-pressed="false"><span>03</span>取景</button><button id="select-3" aria-controls="selected-3" aria-pressed="false"><span>04</span>止线</button><button id="select-4" aria-controls="selected-4" aria-pressed="false"><span>05</span>栖山</button><button id="select-5" aria-controls="selected-5" aria-pressed="false"><span>06</span>墨识 OCR</button></div>
+</section>
+<section class="wrap chapters" id="catalog" aria-labelledby="catalog-title">
+  <div class="listhead"><h2 id="catalog-title">全部作品</h2><output id="count" aria-live="polite">22 项</output>
+  <label class="search" hidden><span>查找作品</span><input type="search" id="find" placeholder="项目名称或技术" autocomplete="off" maxlength="64"></label></div>
+  <div class="filters" role="group" aria-label="选择类别" hidden><button data-kind="all" aria-pressed="true">全部</button><button data-kind="vision" aria-pressed="false">机器视觉</button><button data-kind="drive" aria-pressed="false">仿真与模型</button><button data-kind="tool" aria-pressed="false">个人工具</button><button data-kind="study" aria-pressed="false">交互读本</button><button data-kind="review" aria-pressed="false">备考复盘</button><button data-kind="creative" aria-pressed="false">创意作品</button></div>
+  <p id="empty" hidden>没有符合条件的作品。<button type="button">查看全部</button></p>
+  <div class="grid"><article class="card" id="project-pcb-microvia" data-kind="vision" data-slug="pcb-microvia">
+  <a class="frame" href="https://damocles1-study.github.io/pcb-microvia/#angle" aria-label="微孔复判 · 转动测量线"><img src="screenshots/pcb-microvia.png" alt="微孔边缘放大、半步加测点与两轮残差" width="1360" height="893" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/pcb-microvia" class="">微孔复判</a></h3><small>机器视觉</small></header>
+  <p>把径向采样错开半步，观察漏掉的缺口和新增的待复查孔。</p><p class="stack">Python · C11 · ctypes</p><div class="actions"><a href="https://damocles1-study.github.io/pcb-microvia/#angle" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/pcb-microvia" class="">源码</a>
+<a href="https://github.com/Damocles1-study/pcb-microvia/releases/download/v1.0.0-demo/pcb-microvia-demo.zip" class="">离线实验</a></div>
+</article><article class="card" id="project-microsight" data-kind="vision" data-slug="microsight">
+  <a class="frame" href="https://damocles1-study.github.io/microsight/#shift" aria-label="微鉴 · 切换配准结果"><img src="screenshots/microsight.png" alt="待测图向右移 7 像素、向上移 5 像素，两种方法分别给出 45 和 2 个候选框" width="1280" height="998" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/microsight" class="">微鉴</a></h3><small>机器视觉</small></header>
+  <p>切换对齐前后的差分图，逐个核对候选框并导出意见。</p><p class="stack">OpenCV · FastAPI · React</p><div class="actions"><a href="https://damocles1-study.github.io/microsight/#shift" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/microsight" class="">源码</a>
+<a href="https://github.com/Damocles1-study/microsight/releases/download/v1.0.0-demo/microsight-demo.zip" class="">回放包</a></div>
+</article><article class="card" id="project-qujing-vision" data-kind="vision" data-slug="qujing-vision">
+  <a class="frame" href="https://damocles1-study.github.io/qujing-vision/#104" aria-label="取景 · 检查第 04 帧"><img src="screenshots/qujing-vision.png" alt="合成道路第 04 帧与本机 ONNX Runtime 检测结果并排对照" width="1360" height="920" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/qujing-vision" class="">取景</a></h3><small>机器视觉</small></header>
+  <p>逐帧回看车辆漏检，对照模型导出前后的数值变化。</p><p class="stack">PyTorch · ONNX Runtime</p><div class="actions"><a href="https://damocles1-study.github.io/qujing-vision/#104" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/qujing-vision" class="">源码</a>
+<a href="https://github.com/Damocles1-study/qujing-vision/releases/download/v1.0.0-demo/qujing-vision-demo.zip" class="">演示包</a></div>
+</article><article class="card" id="project-drive-demo" data-kind="drive" data-slug="drive-demo">
+  <a class="frame" href="https://damocles1-study.github.io/drive-demo/?demo=1" aria-label="止线 · 进入驾驶台"><img src="screenshots/drive-demo.png" alt="止线驾驶台实机截图。左侧是驾驶席，右侧是同一时刻的规划路线、跟车和路缘骑手标注" width="1440" height="940" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/drive-demo" class="">止线</a></h3><small>仿真与模型</small></header>
+  <p>在三维驾驶台暂停一帧，查路线、限速和跟车判断。</p><p class="stack">TypeScript · Three.js</p><div class="actions"><a href="https://damocles1-study.github.io/drive-demo/?demo=1" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/drive-demo" class="">源码</a>
+<a href="https://codeload.github.com/Damocles1-study/drive-demo/zip/refs/heads/main" class="">源码 ZIP</a></div>
+</article><article class="card" id="project-qishan" data-kind="tool" data-slug="qishan">
+  <a class="frame" href="https://damocles1-study.github.io/qishan/#room" aria-label="栖山 · 试一次排障"><img src="screenshots/qishan.png" alt="虚拟机房，Ubuntu 监听 8080，代理却把请求交给 8181" width="1455" height="1074" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/qishan" class="">栖山</a></h3><small>个人工具</small></header>
+  <p>在模拟终端查日志和端口，练习 Python，再换题复测。</p><p class="stack">JavaScript · Swift · Android</p><div class="actions"><a href="https://damocles1-study.github.io/qishan/#room" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/qishan" class="">源码</a>
+<a href="https://github.com/Damocles1-study/qishan/releases/tag/v5.4.1-preview.1" class="">三端预览</a></div>
+</article><article class="card" id="project-moshi-ocr" data-kind="vision" data-slug="moshi-ocr">
+  <a class="frame" href="https://github.com/Damocles1-study/moshi-ocr" aria-label="墨识 OCR · 看复核过程"><img src="screenshots/moshi-ocr.png" alt="单字复核，查看「风」的字形、候选和复读结果" width="1752" height="806" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/moshi-ocr" class="">墨识 OCR</a></h3><small>机器视觉</small></header>
+  <p>离线复核手写稿的字形、偏旁和删除线，导出 Word。</p><p class="stack">Python · ONNX Runtime · Swift</p><div class="actions"><a href="https://github.com/Damocles1-study/moshi-ocr" class="trial">看复核过程</a>
+<a href="https://github.com/Damocles1-study/moshi-ocr/releases/tag/v1.1.0" class="">Mac 下载</a></div>
+</article><article class="card" id="project-kaoyan-408" data-kind="review" data-slug="kaoyan-408">
+  <a class="frame" href="https://damocles1-study.github.io/kaoyan-408/模拟器_循环队列.html" aria-label="408 复盘中心 · 在线体验"><img src="screenshots/kaoyan-408.png" alt="队列中已有五个元素，再次入队被拒绝。右侧显示两个指针和判满条件。" width="1479" height="822" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/kaoyan-408" class="">408 复盘中心</a></h3><small>备考复盘</small></header>
+  <p>把队列填满，再试一次入队。也能从错题退回模拟器。</p><p class="stack">JavaScript · C</p><div class="actions"><a href="https://damocles1-study.github.io/kaoyan-408/模拟器_循环队列.html" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/kaoyan-408" class="">源码</a></div>
+</article><article class="card" id="project-math1-review-center" data-kind="review" data-slug="math1-review-center">
+  <a class="frame" href="https://damocles1-study.github.io/math1-review-center/精读版/第13章_多元函数微分学.html?example=parabola#t1-fn" aria-label="数学一复盘中心 · 在线体验"><img src="screenshots/math1-review-center.png" alt="选择抛物线后，左边画出靠近原点的路径，右边显示不同参数对应的极限" width="1296" height="1080" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/math1-review-center" class="">数学一复盘中心</a></h3><small>备考复盘</small></header>
+  <p>从直线切到抛物线，对照不同路径趋近原点时的极限。</p><p class="stack">JavaScript · 数学可视化</p><div class="actions"><a href="https://damocles1-study.github.io/math1-review-center/精读版/第13章_多元函数微分学.html?example=parabola#t1-fn" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/math1-review-center" class="">源码</a></div>
+</article><article class="card" id="project-kaoyan-english" data-kind="review" data-slug="kaoyan-english">
+  <a class="frame" href="https://damocles1-study.github.io/kaoyan-english/新版/演示阅读.html?tab=read&amp;word=frame" aria-label="英语一阅读复盘 · 在线体验"><img src="screenshots/kaoyan-english.png" alt="点 frame 显示右栏语境词卡，展开第一段译文，第二段仍然保留英文" width="1770" height="1199" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/kaoyan-english" class="">英语一阅读复盘</a></h3><small>备考复盘</small></header>
+  <p>读一段原创示例，在原句查词，再逐题定位证据。</p><p class="stack">JavaScript · 阅读工具</p><div class="actions"><a href="https://damocles1-study.github.io/kaoyan-english/新版/演示阅读.html?tab=read&amp;word=frame" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/kaoyan-english" class="">源码</a></div>
+</article><article class="card" id="project-kaoyan-politics" data-kind="review" data-slug="kaoyan-politics">
+  <a class="frame" href="https://damocles1-study.github.io/kaoyan-politics/讲义/演示.html" aria-label="政治复盘中心 · 在线体验"><img src="screenshots/kaoyan-politics.png" alt="图书馆案例讲义和本节三题，完成练习后返回，单选、多选和整节都显示勾号" width="1470" height="1181" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/kaoyan-politics" class="">政治复盘中心</a></h3><small>备考复盘</small></header>
+  <p>从讲义进入分节练习，答完回到之前读过的段落。</p><p class="stack">JavaScript · 讲练联动</p><div class="actions"><a href="https://damocles1-study.github.io/kaoyan-politics/讲义/演示.html" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/kaoyan-politics" class="">源码</a></div>
+</article><article class="card" id="project-stopline-junction" data-kind="drive" data-slug="stopline-junction">
+  <a class="frame" href="https://damocles1-study.github.io/stopline-junction/" aria-label="止线 · 月湾路口 · 在线体验"><img src="screenshots/stopline-junction.jpg" alt="救援优先场景，主视图、等待统计和两轮灯时位于同一屏" width="1400" height="960" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/stopline-junction" class="">止线 · 月湾路口</a></h3><small>仿真与模型</small></header>
+  <p>给同一批模拟车流换一套灯时，比较等待与救援优先。</p><p class="stack">Three.js · Swift</p><div class="actions"><a href="https://damocles1-study.github.io/stopline-junction/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/stopline-junction" class="">源码</a>
+<a href="https://github.com/Damocles1-study/stopline-junction/releases/tag/v0.1.0-preview.1" class="">离线下载</a></div>
+</article><article class="card" id="project-chuya-lab" data-kind="drive" data-slug="chuya-lab">
+  <a class="frame" href="https://damocles1-study.github.io/chuya-lab/合行/" aria-label="初芽 · 在线体验"><img src="screenshots/chuya-lab.jpg" alt="第 25 号地图，小芽停在 11 号格，向下的指示正对石头" width="1360" height="952" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/chuya-lab" class="">初芽</a></h3><small>仿真与模型</small></header>
+  <p>在同一张地图补拍一次路标，复查小车能否到达。</p><p class="stack">Python · JavaScript</p><div class="actions"><a href="https://damocles1-study.github.io/chuya-lab/合行/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/chuya-lab" class="">源码</a>
+<a href="https://github.com/Damocles1-study/chuya-lab/releases/download/v1.0.0-demo/Chuya-Lab.zip" class="">离线包</a></div>
+</article><article class="card" id="project-shouqi" data-kind="tool" data-slug="shouqi">
+  <a class="frame" href="https://damocles1-study.github.io/shouqi/#sample" aria-label="收齐 · 在线体验"><img src="screenshots/shouqi.jpg" alt="合成名单和四份文件，待核对、重名和缺交分开列出" width="1280" height="935" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/shouqi" class="">收齐</a></h3><small>个人工具</small></header>
+  <p>把名单和文件放到一起，单独列出重名、重复和缺交。</p><p class="stack">JavaScript · Swift · Vision</p><div class="actions"><a href="https://damocles1-study.github.io/shouqi/#sample" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/shouqi" class="">源码</a>
+<a href="https://github.com/Damocles1-study/shouqi/releases/tag/v1.1.3-preview.1" class="">离线下载</a></div>
+</article><article class="card" id="project-fieldpost" data-kind="creative" data-slug="fieldpost">
+  <a class="frame" href="https://damocles1-study.github.io/fieldpost/" aria-label="寄景 · 在线体验"><img src="screenshots/fieldpost.jpg" alt="寄景漫游，麦田与柏树和画面右上方的取景邮票" width="1440" height="950" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/fieldpost" class="">寄景</a></h3><small>创意作品</small></header>
+  <p>看两幅画，切下一枚图票，把短句写在可打印的画笺上。</p><p class="stack">Swift · Android · JavaScript</p><div class="actions"><a href="https://damocles1-study.github.io/fieldpost/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/fieldpost" class="">源码</a>
+<a href="https://github.com/Damocles1-study/fieldpost/releases/tag/v1.0.1-preview.1" class="">三端预览</a></div>
+</article><article class="card" id="project-aftertide" data-kind="creative" data-slug="aftertide">
+  <a class="frame" href="https://github.com/Damocles1-study/aftertide/releases/download/v10.0/Aftertide-10-Demo.mp4" aria-label="余潮 · 鹭书 · 72 秒实录"><img src="screenshots/aftertide.jpg" alt="雾渡的红帆船、救援目标和右上角正在学习的白鹭" width="1280" height="760" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/aftertide" class="">余潮 · 鹭书</a></h3><small>创意作品</small></header>
+  <p>驾驶红帆船救人，也可以停下来观察白鹭如何试错。</p><p class="stack">JavaScript · macOS</p><div class="actions"><a href="https://github.com/Damocles1-study/aftertide/releases/download/v10.0/Aftertide-10-Demo.mp4" class="trial">72 秒实录</a>
+<a href="https://github.com/Damocles1-study/aftertide" class="">源码</a>
+<a href="https://github.com/Damocles1-study/aftertide/releases/tag/v10.0" class="">Mac 预览</a></div>
+</article><article class="card" id="project-hinge-lab" data-kind="creative" data-slug="hinge-lab">
+  <a class="frame" href="https://damocles1-study.github.io/hinge-lab/" aria-label="合页 · 洄湾夜场 · 在线体验"><img src="screenshots/hinge-lab.jpg" alt="洄湾夜场，18 时 07 分出发，18 时 16 分才到码头" width="1280" height="900" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/hinge-lab" class="">合页 · 洄湾夜场</a></h3><small>创意作品</small></header>
+  <p>在一张夜场票里拆路、换灯，把这一局带到另一台设备。</p><p class="stack">JavaScript · Python</p><div class="actions"><a href="https://damocles1-study.github.io/hinge-lab/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/hinge-lab" class="">源码</a>
+<a href="https://github.com/Damocles1-study/hinge-lab/releases/download/v0.1.0-preview.1/Hinge-Lab.zip" class="">离线包</a></div>
+</article><article class="card" id="project-genesis-library" data-kind="study" data-slug="genesis-library">
+  <a class="frame" href="https://damocles1-study.github.io/genesis-library/" aria-label="创世书房 · 在线体验"><img src="screenshots/genesis-library.jpg" alt="创世书房首页，搜索框、五组书架和八部计算机系列" width="1420" height="1016" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/genesis-library" class="">创世书房</a></h3><small>交互读本</small></header>
+  <p>走进三十本交互读物，拆解芯片、执行指令、研究一帧车流。</p><p class="stack">Python · JavaScript</p><div class="actions"><a href="https://damocles1-study.github.io/genesis-library/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/genesis-library" class="">源码</a></div>
+</article><article class="card" id="project-computer-genesis" data-kind="study" data-slug="computer-genesis">
+  <a class="frame" href="https://damocles1-study.github.io/computer-genesis/" aria-label="计算机创世记 · 在线体验"><img src="screenshots/computer-genesis.jpg" alt="四位加法器的开关与进位灯，七加一得到八" width="1230" height="867" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/computer-genesis" class="">计算机创世记</a></h3><small>交互读本</small></header>
+  <p>拨动加法器开关，从一盏进位灯读到神经网络。</p><p class="stack">JavaScript · 交互实验</p><div class="actions"><a href="https://damocles1-study.github.io/computer-genesis/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/computer-genesis" class="">源码</a></div>
+</article><article class="card" id="project-shufen-sucheng" data-kind="study" data-slug="shufen-sucheng">
+  <a class="frame" href="https://damocles1-study.github.io/shufen-sucheng/" aria-label="数分速成 · 在线体验"><img src="screenshots/shufen-sucheng.jpg" alt="和式极限的实际交互视图，二十三个窄矩形逼近曲线下面积" width="570" height="549" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/shufen-sucheng" class="">数分速成</a></h3><small>交互读本</small></header>
+  <p>细分一条曲线下的矩形，逐行展开和式极限的推导。</p><p class="stack">JavaScript · KaTeX</p><div class="actions"><a href="https://damocles1-study.github.io/shufen-sucheng/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/shufen-sucheng" class="">源码</a></div>
+</article><article class="card" id="project-know-the-world" data-kind="study" data-slug="know-the-world">
+  <a class="frame" href="https://damocles1-study.github.io/know-the-world/" aria-label="认识世界 · 在线体验"><img src="screenshots/know-the-world.jpg" alt="机会成本词条，把一天里的时间分给几件不同的事" width="1300" height="885" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/know-the-world" class="">认识世界</a></h3><small>交互读本</small></header>
+  <p>从日常的时间分配理解机会成本，再跨卷查找相关概念。</p><p class="stack">JavaScript · 离线阅读</p><div class="actions"><a href="https://damocles1-study.github.io/know-the-world/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/know-the-world" class="">源码</a></div>
+</article><article class="card" id="project-career-ledger" data-kind="tool" data-slug="career-ledger">
+  <a class="frame" href="https://damocles1-study.github.io/career-ledger/" aria-label="路线台账 · 在线体验"><img src="screenshots/career-ledger.jpg" alt="上海大厂本科与硕士、苏州公务员本科的三条净资产曲线" width="1380" height="932" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/career-ledger" class="">路线台账</a></h3><small>个人工具</small></header>
+  <p>修改城市和学制，比较不同假设下的现金流与追平年龄。</p><p class="stack">JavaScript · 数据可视化</p><div class="actions"><a href="https://damocles1-study.github.io/career-ledger/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/career-ledger" class="">源码</a></div>
+</article><article class="card" id="project-lucid" data-kind="study" data-slug="lucid">
+  <a class="frame" href="https://damocles1-study.github.io/lucid/" aria-label="清醒 · 在线体验"><img src="screenshots/lucid.png" alt="清醒首页，进入完整世界和五分钟故事的两个入口" width="2160" height="1440" loading="lazy" decoding="async"></a>
+  <header><h3><a href="https://github.com/Damocles1-study/lucid" class="">清醒</a></h3><small>交互读本</small></header>
+  <p>切换试用、续费和合作条件，重新判断同一件事。</p><p class="stack">React · TypeScript</p><div class="actions"><a href="https://damocles1-study.github.io/lucid/" class="trial">体验</a>
+<a href="https://github.com/Damocles1-study/lucid" class="">源码</a></div>
+</article></div>
+</section>
+</main>
+<footer><div class="wrap">
+<h2>关于这些作品</h2>
+<div><p>我正在学习信息与计算科学。项目使用 Claude Code、Codex 等工具辅助开发。我提出需求，在使用中记录问题、反馈修改，再拿具体例子核验结果。</p>
+<p>视觉网页以合成样本展示，取景另有历史模型的桌面 CPU 对照。仿真、练习环境和设备验证的范围见各仓库。页面使用实际运行截图，寄景图像见<a href="https://github.com/Damocles1-study/fieldpost/blob/main/docs/credits.md">馆藏索引</a>。</p>
+<p><a href="https://github.com/Damocles1-study/Damocles1-study" class="">作品集源码</a>　<a href="#top">返回开头 ↑</a></p></div>
+</div></footer>
+</body></html>
