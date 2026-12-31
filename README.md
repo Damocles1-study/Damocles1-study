@@ -1,12 +1,12 @@
 # 从一张图里找出问题
 
-**[浏览全部 24 件作品](https://damocles1-study.github.io/Damocles1-study/)** · [下载离线作品集 · 46 MB](https://github.com/Damocles1-study/Damocles1-study/releases/download/v2026.12-preview.1/Portfolio-Offline-2026.12.zip) · [30 秒看视觉实验](https://damocles1-study.github.io/Damocles1-study/in-action.html#vision) · [按技术或项目名查找](https://damocles1-study.github.io/Damocles1-study/#catalog)
+**[浏览全部 25 件作品](https://damocles1-study.github.io/Damocles1-study/)** · [下载离线作品集 · 46 MB](https://github.com/Damocles1-study/Damocles1-study/releases/download/v2026.12-preview.1/Portfolio-Offline-2026.12.zip) · [30 秒看视觉实验](https://damocles1-study.github.io/Damocles1-study/in-action.html#vision) · [按技术或项目名查找](https://damocles1-study.github.io/Damocles1-study/#catalog)
 
 我是信息与计算科学专业的本科生。遇到看不懂的结果，我喜欢先找一个能重现它的例子，再做一个可以改参数、看差别的小工具。
 
 [转动微孔测量线](https://damocles1-study.github.io/pcb-microvia/#angle) · [看一帧车辆检测](https://damocles1-study.github.io/qujing-vision/#104) · [试一次终端排障](https://damocles1-study.github.io/qishan/#room)
 
-没有网络时，完整解压离线包，双击 `打开作品集.html`。可以调微孔检测参数、切换车辆检测框、练习终端排障。10 项可直接操作，另可浏览全部 24 件作品的 111 张实图和三段操作实录。
+没有网络时，完整解压离线包，双击 `打开作品集.html`。可以调微孔检测参数、切换车辆检测框、练习终端排障。10 项可直接操作，另可浏览全部 25 件作品的 111 张实图和三段操作实录。
 
 <table>
 <tr>
@@ -87,8 +87,30 @@
 
 - **[StudyMate](https://github.com/Damocles1-study/studymate-search)**　查一条串口排障笔记，沿着 BM25 的得分回到原句。[试查字节序](https://damocles1-study.github.io/studymate-search/#serial) · [看检索失误](https://damocles1-study.github.io/studymate-search/#failures) · [离线包](https://github.com/Damocles1-study/studymate-search/releases/download/v1.0.0-demo/StudyMate-Search.zip)
 - **[收齐](https://github.com/Damocles1-study/shouqi)**　对照名单找出缺交、同名和重复文件。[体验](https://damocles1-study.github.io/shouqi/#sample) · [离线网页](https://github.com/Damocles1-study/shouqi/releases/download/v1.1.3-preview.1/Shouqi-Web.zip)
-- **[寄景](https://github.com/Damocles1-study/fieldpost)**　对看两幅画，取一枚邮票，写一张画笺。[体验](https://damocles1-study.github.io/fieldpost/) · [三端预览](https://github.com/Damocles1-study/fieldpost/releases/tag/v1.0.1-preview.1)
 - **[路线台账](https://github.com/Damocles1-study/career-ledger)**　改学制和城市，比较假设条件下的现金流。[体验](https://damocles1-study.github.io/career-ledger/)
+
+### 美学前端视觉研究
+
+从两幅画里看出差别，可以动手试试这两种方式。
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://damocles1-study.github.io/fieldpost/"><img src="docs/screenshots/fieldpost.jpg" alt="寄景里从柏树顶端取一枚邮票" width="100%"></a>
+<br><strong>寄景</strong>　从画里裁一枚邮票，配上短句，存成可打印的画笺。
+<br><sub>Swift · Android · JavaScript</sub>
+<br><a href="https://damocles1-study.github.io/fieldpost/">看画</a> · <a href="https://github.com/Damocles1-study/fieldpost">源码</a> · <a href="https://github.com/Damocles1-study/fieldpost/releases/tag/v1.0.1-preview.1">三端下载</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://damocles1-study.github.io/crossdraft/#page=4&amp;cut=56"><img src="docs/screenshots/crossdraft.jpg" alt="拖动《盐场》的晨暮分界线" width="100%"></a>
+<br><strong>过堂风</strong>　拖动分界线，看盐场从清晨变成傍晚。配册《顺路》可以展开成长卷。
+<br><sub>JavaScript · CSS · Playwright</sub>
+<br><a href="https://damocles1-study.github.io/crossdraft/#page=4&amp;cut=56">看盐场</a> · <a href="https://damocles1-study.github.io/crossdraft/on-my-way/">顺路</a> · <a href="https://github.com/Damocles1-study/crossdraft">源码</a> · <a href="https://github.com/Damocles1-study/crossdraft/releases/download/v1.0.0/Crossdraft-Web.zip">两册下载</a>
+</td>
+</tr>
+</table>
+
+《寄景》使用开放馆藏图像。《过堂风》和《顺路》的绘画底图由 AI 生成，以上两张图都是网页实际运行画面。
 
 ### 边读边动手
 

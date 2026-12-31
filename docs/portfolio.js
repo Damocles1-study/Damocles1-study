@@ -28,7 +28,7 @@
     const words = search.value.trim().toLowerCase().split(/\s+/);
     let count = 0;
     cards.forEach(card => {
-      const haystack = (card.dataset.slug + ' ' + card.textContent).toLowerCase();
+      const haystack = (card.dataset.slug + ' ' + (card.dataset.search || '') + ' ' + card.textContent).toLowerCase();
       const ok = (active === 'all' || card.dataset.kind === active)
         && words.every(word => haystack.includes(word));
       card.hidden = !ok;
