@@ -1,12 +1,12 @@
 # 从一张图里找出问题
 
-**[浏览全部 25 件作品](https://damocles1-study.github.io/Damocles1-study/)** · [下载离线作品集 · 46 MB](https://github.com/Damocles1-study/Damocles1-study/releases/download/v2026.12-preview.1/Portfolio-Offline-2026.12.zip) · [30 秒看视觉实验](https://damocles1-study.github.io/Damocles1-study/in-action.html#vision) · [按技术或项目名查找](https://damocles1-study.github.io/Damocles1-study/#catalog)
+**[浏览全部 25 件作品](https://damocles1-study.github.io/Damocles1-study/)** · [下载离线作品集 · 54 MB](https://github.com/Damocles1-study/Damocles1-study/releases/download/v2026.12-preview.2/Portfolio-Offline-2026.12.2.zip) · [30 秒看视觉实验](https://damocles1-study.github.io/Damocles1-study/in-action.html#vision) · [按技术或项目名查找](https://damocles1-study.github.io/Damocles1-study/#catalog)
 
 我是信息与计算科学专业的本科生。遇到看不懂的结果，我喜欢先找一个能重现它的例子，再做一个可以改参数、看差别的小工具。
 
 [转动微孔测量线](https://damocles1-study.github.io/pcb-microvia/#angle) · [看一帧车辆检测](https://damocles1-study.github.io/qujing-vision/#104) · [试一次终端排障](https://damocles1-study.github.io/qishan/#room)
 
-没有网络时，完整解压离线包，双击 `打开作品集.html`。可以调微孔检测参数、切换车辆检测框、练习终端排障。10 项可直接操作，另可浏览全部 25 件作品的 111 张实图和三段操作实录。
+没有网络时，完整解压离线包，双击 `打开作品集.html`。可以调微孔检测参数、切换车辆检测框、练习终端排障。11 项可直接操作。包内有 25 件作品的 116 张运行截图和三段操作实录。
 
 <table>
 <tr>
@@ -91,7 +91,7 @@
 
 ### 美学前端视觉研究
 
-从两幅画里看出差别，可以动手试试这两种方式。
+在《寄景》里把画的一角带走，或在《过堂风》里看同一片盐田怎样入夜。
 
 <table>
 <tr>
