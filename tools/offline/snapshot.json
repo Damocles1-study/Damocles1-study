@@ -160,6 +160,16 @@
       "src": "screenshots/fieldpost.jpg",
       "sha": "bb59ec44a245d52ef6898f101995fac8f289f860b43ee0d8511294cb23923ba8"
     },
+    "crossdraft": {
+      "name": "过堂风",
+      "gh": "https://github.com/Damocles1-study/crossdraft",
+      "act": "看盐场",
+      "live": "https://damocles1-study.github.io/crossdraft/#page=4&cut=56",
+      "file": "https://github.com/Damocles1-study/crossdraft/releases/download/v1.0.0/Crossdraft-Web.zip",
+      "source": "screenshots/salt.jpg",
+      "src": "screenshots/crossdraft.jpg",
+      "sha": "19b51871b38cfa1e83a398411e6c8fa22e462836e117309d02aacbfb5d725bbc"
+    },
     "aftertide": {
       "name": "余潮 · 鹭书",
       "gh": "https://github.com/Damocles1-study/aftertide",
@@ -1059,23 +1069,23 @@
       }
     },
     "Damocles1-study": {
-      "remote": "ae27a5c6bac044d2d7c644db7c28184b8ca9be9c",
+      "remote": "feeb2cb63cecb4d4e65b1ac685419fa5bea1a5bc",
       "sources": {
         "docs/portfolio.css": [
-          7908,
-          "853a9098dc6c1b51e23b420af4e89ee67a85f5cfcf83f8a288ac31fa7a08b24a"
+          8303,
+          "dc1f264e3a95c84cebae2cf1b3e7ef72261d8ac65e88fa550b4af3ee7af76857"
         ],
         "docs/cinema.css": [
           1572,
           "41d6ba76c9386de8768599cb407dbaaa9472eed3841eaa0e5ffdc83fbf865ca7"
         ],
         "docs/portfolio.js": [
-          2032,
-          "e3f4e229693ae00e33a028b40a14cda6caf412bb0cf370159282f3e4cc36cbd9"
+          2068,
+          "6cb3615977f5244593fea4edeca9309bc5b290c54e590370152794bfbf35eaf2"
         ],
         "docs/index.html": [
-          33685,
-          "960908b8af7fe4c83a6ab5d5bc07491c53e25d55e013ebe73aba16e909821087"
+          35177,
+          "73a82cc258fcb5cc87acffc352d801876bbf48dc793bb88002956b4f3f1ac9b6"
         ],
         "docs/in-action.html": [
           6210,
@@ -1100,6 +1110,131 @@
         "docs/cinema.js": [
           2335,
           "6796e109d143d438e3460d99ea697d6214f27367f10ff76bb4a24315bfe45711"
+        ]
+      }
+    },
+    "crossdraft": {
+      "remote": "a83e83d2eea503be7a45d2e7b5bae39379bfc00e",
+      "sources": {
+        "index.html": [
+          11373,
+          "c8d178b4e4568cf13fae9fe6efc19eb2db2da5ee22d84caa25bcb9f19fa88c28"
+        ],
+        "gallery.css": [
+          17254,
+          "2928274f675dc761c81c29a51b8a7edfe528fcf10ca2f6cd2d1a88d16e455d03"
+        ],
+        "gallery.js": [
+          10856,
+          "24ac79300bfc370fd2edfb765ce10d2ed67afeca9a73dcd2aa97fd1d31c4c91d"
+        ],
+        "works.js": [
+          12366,
+          "6d6704498248bea80a4797b72b50c5a5724ef07c7a4397369197853ad943665c"
+        ],
+        "on-my-way/index.html": [
+          10808,
+          "c2244456bf54cb3bb75c8404c4e1b31df60d92654f6ab724ab8fc6d656ba1e05"
+        ],
+        "on-my-way/book.html": [
+          6077,
+          "108b3f64b8e78506f2d85442c3b2b8cf99539e5b046adfbd7f5f5a916285eba0"
+        ],
+        "on-my-way/book.css": [
+          3909,
+          "236e81a25d273f7ac6e428f2b8fcae29f99751789710eb2c4d4e5a274aa234e9"
+        ],
+        "on-my-way/notes.css": [
+          2102,
+          "f0f7e78132db439297f67f6490d189c20c647a9d8a62db786dbe045037896077"
+        ],
+        "art/ferry.jpg": [
+          556011,
+          "a6956b80b2dbafc36a4457cb3980720f16aaf05017a671555ab1766cfbca674e"
+        ],
+        "art/hall.jpg": [
+          338543,
+          "0ce3ab74afa64fa44a70b6129a92aed2024f9b5ca4e6ccb92b37d6e7d28b24bc"
+        ],
+        "art/mend.jpg": [
+          285421,
+          "1b4d095c3aed745f688e9c7d4e6dc9b3af1020461e6f997a3bee2a1acef3523b"
+        ],
+        "art/post.jpg": [
+          553171,
+          "ae10a82c43090b80d9023df25e0e691aa28ef792bd40ef47d7a39b98a0705564"
+        ],
+        "art/red.jpg": [
+          311735,
+          "5534322ae06f552b37753a79a52ca7bea45e61b5f306f29b865662e654a93d41"
+        ],
+        "art/reed.jpg": [
+          140782,
+          "790f36c74bf4001612f9af20045a645ddde1bb59afb743d7978a705c934e0f8d"
+        ],
+        "art/sail.jpg": [
+          370993,
+          "89c1c07f83714befe1097b6f91f1560e7e1e8c76e0290f0d7856b7d549b8b97e"
+        ],
+        "art/section-en.png": [
+          169273,
+          "d79a3b3d90f00e57512b108a4678876122cb0588f4a54c625edd0ea6f136f9c3"
+        ],
+        "art/section-zh.png": [
+          168752,
+          "faf0ca7ae1dfa321d3370bfd43f3dcafb1a1d5007bde76226071b5f0bf08fd30"
+        ],
+        "art/tideA.jpg": [
+          278342,
+          "9f2e64dc6c15ff90ce3684986e2a855b97e0bff70199f5d29cd2bb8e411edad4"
+        ],
+        "art/tideB.jpg": [
+          350098,
+          "02f36de501f8a51f819a9a7f071f6379b13c41387bb9990bf3cc20349f106355"
+        ],
+        "on-my-way/art/00-on-the-line.jpg": [
+          536110,
+          "0f3a8ed34ace4b881927535defd765638b5d68a5aa89abb379c317c9fbdc6430"
+        ],
+        "on-my-way/art/02-halves.jpg": [
+          754547,
+          "906afc649b375f44aded36cf85a53b34c7cb05da71ea57a266cf3b5241aa8fd9"
+        ],
+        "on-my-way/art/03-two-blues.jpg": [
+          686697,
+          "faf77d5919d826a590a28a6063a1e353f6a13202a14876c9d7efa103d286314f"
+        ],
+        "on-my-way/art/04-the-walk.jpg": [
+          891953,
+          "747a887be973748857fe55e30e0881f33fc31026b144c5030f1a53cd80d91755"
+        ],
+        "on-my-way/art/05-reflections.jpg": [
+          548545,
+          "57bb68fa680b2162bf39dd4e75c36047b84d2050aaa4cf16f8e2e205ce2b0cc7"
+        ],
+        "on-my-way/art/06-on-my-way.jpg": [
+          610458,
+          "c620b36da93ede4eea29f45e54adc075a88d13a96d7919272b15e34c3545542d"
+        ],
+        "screenshots/salt.jpg": [
+          99084,
+          "19b51871b38cfa1e83a398411e6c8fa22e462836e117309d02aacbfb5d725bbc"
+        ],
+        "screenshots/cover.jpg": [
+          137959,
+          "d0703072792dfc4a2bcdf173565bf58df28642105bbdd73e3da239f5863da7df"
+        ],
+        "screenshots/index.jpg": [
+          261583,
+          "cb57e01429c7d6069a6decdda1e18a1944916783da02d8adebd222904e9fddc0"
+        ],
+        "screenshots/ferry-phone.jpg": [
+          89580,
+          "e61f52d4150a4ae8b34e45370e1af428bc221820cee11baf34d4832d186bff6c"
+        ],
+        "on-my-way/notes-preview.jpg": [
+          151893,
+          "9345f7e5d56cea120d302e2e10c97badb91cbeb065ef6da93bce94ca6777e3ca"
         ]
       }
     }
@@ -1814,6 +1949,55 @@
             950
           ],
           "alt": "编辑一张以归棹册为底的示例竖笺，右侧可选竖排字与纸色"
+        }
+      ]
+    },
+    "crossdraft": {
+      "images": [
+        {
+          "path": "screenshots/salt.jpg",
+          "sha256": "19b51871b38cfa1e83a398411e6c8fa22e462836e117309d02aacbfb5d725bbc",
+          "natural": [
+            1320,
+            820
+          ],
+          "alt": "《盐场》晨暮对照，分界线停在晨景占 56% 的位置"
+        },
+        {
+          "path": "screenshots/cover.jpg",
+          "sha256": "d0703072792dfc4a2bcdf173565bf58df28642105bbdd73e3da239f5863da7df",
+          "natural": [
+            1320,
+            820
+          ],
+          "alt": "《过堂风》中文封面，直排题字旁是一面有缝线的红帆"
+        },
+        {
+          "path": "screenshots/index.jpg",
+          "sha256": "cb57e01429c7d6069a6decdda1e18a1944916783da02d8adebd222904e9fddc0",
+          "natural": [
+            1280,
+            955
+          ],
+          "alt": "全册目录，九幅缩略图中选中了《早班渡》"
+        },
+        {
+          "path": "screenshots/ferry-phone.jpg",
+          "sha256": "e61f52d4150a4ae8b34e45370e1af428bc221820cee11baf34d4832d186bff6c",
+          "natural": [
+            390,
+            844
+          ],
+          "alt": "手机英文版《早班渡》，女子迎风在船头系着红巾"
+        },
+        {
+          "path": "on-my-way/notes-preview.jpg",
+          "sha256": "9345f7e5d56cea120d302e2e10c97badb91cbeb065ef6da93bce94ca6777e3ca",
+          "natural": [
+            1170,
+            1040
+          ],
+          "alt": "《顺路》配册里的《晾衣绳上》，中英文画记同时展开"
         }
       ]
     },

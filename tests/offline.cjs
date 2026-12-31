@@ -34,6 +34,7 @@ async function test(type, width) {
       isMobile: width < 800,
       offline: type === 'chromium',
       acceptDownloads: false,
+      serviceWorkers: 'block',
       locale: 'zh-CN',
       deviceScaleFactor: 1,
     })
@@ -64,7 +65,7 @@ async function test(type, width) {
             .map((t) => [t.dataset.slug, t.querySelector('a.trial').href]),
         ),
       )
-    assert.equal(Object.keys(boxes).length, 10)
+    assert.equal(Object.keys(boxes).length, 11)
     const ink = async (p) => p.locator('body').innerText()
     const fit = async (p) => {
       const z = await p.evaluate(() => [
@@ -85,17 +86,20 @@ async function test(type, width) {
     }
     {
       await run('目录与检索', async () => {
-        assert.equal(await portal.locator('.card').count(), 24)
+        assert.equal(await portal.locator('.card').count(), 25)
+        assert.equal(await portal.locator('a[href*="Portfolio-Offline-"]').count(), 0)
+        assert.equal(await portal.locator('#onlyLocal').innerText(), '11 项可离线操作')
+        assert.match(await portal.innerText('.tour'), /116 张运行截图/)
         await fit(portal)
         for (const [id, n] of Object.entries({
-          offline: 10,
+          offline: 11,
           vision: 4,
-          creative: 3,
+          creative: 4,
           tool: 4,
           drive: 4,
           review: 4,
           study: 5,
-          all: 24,
+          all: 25,
         })) {
           await portal.locator('button[data-kind="' + id + '"]').click()
           assert.equal(await portal.locator('.card:visible').count(), n)
@@ -107,8 +111,29 @@ async function test(type, width) {
         assert.equal(await portal.locator('.card:visible').count(), 0)
         await portal.locator('#empty button').click()
         await portal.locator('#onlyLocal').click()
-        assert.equal(await portal.locator('.card:visible').count(), 10)
+        assert.equal(await portal.locator('.card:visible').count(), 11)
+        const project = portal.locator('#project-crossdraft')
+        for (const query of ['顺路', 'On My Way', '借来的红']) {
+          await portal.fill('#find', query)
+          assert.ok(await project.isVisible())
+        }
+        const direct = project.locator('a[href="apps/crossdraft/on-my-way/index.html"]')
+        const [companion] = await Promise.all([ctx.waitForEvent('page'), direct.click()])
+        try {
+          await companion.waitForURL(target('apps/crossdraft/on-my-way/index.html'))
+          assert.equal(await companion.locator('main details').count(), 16)
+          await fit(companion)
+        } finally {
+          await companion.close()
+        }
+        await portal.fill('#find', '')
         await portal.locator('button[data-kind="all"]').click()
+        await portal.fill('#find', '美学前端视觉研究')
+        const related = await portal.locator('.card:visible').evaluateAll((cards) =>
+          cards.map((card) => card.dataset.slug).sort(),
+        )
+        assert.deepEqual(related, ['crossdraft', 'fieldpost'])
+        await portal.fill('#find', '')
         for (let i = 1; i <= 6; i++) {
           await portal.locator('#select-' + (i - 1)).click()
           assert.equal(await portal.locator('.slide:visible').count(), 1)
@@ -119,7 +144,7 @@ async function test(type, width) {
           document.querySelectorAll('.card img').forEach((i) => (i.loading = 'eager')),
         )
         await portal.locator('.card img').evaluateAll((ims) => Promise.all(ims.map((i) => i.decode())))
-        return '24 张预览，八种筛选，六张精选'
+        return '25 张预览，八种筛选，六张精选'
       })
       await run('逐图浏览', async () => {
         const keys = await portal.locator('.card').evaluateAll((els) => els.map((e) => e.dataset.slug))
@@ -163,7 +188,8 @@ async function test(type, width) {
           await portal.keyboard.press('Escape')
           await portal.locator('dialog').waitFor({ state: 'hidden' })
         }
-        assert.equal(count.size, 111)
+        assert.equal(count.size, 116)
+        assert.equal(await portal.evaluate(() => records.crossdraft.images.length), 5)
         if (width <= 900) {
           await portal.locator('#project-microsight .frame').tap()
           await portal.locator('#currentPhoto').evaluate((i) => {
@@ -429,6 +455,88 @@ async function test(type, width) {
         await p.locator('[data-view="missing"]').click()
         assert.equal(await p.locator('#list .entry').count(), 1)
         return '待认领切换至一人缺交'
+      })
+      await action('crossdraft', async (p) => {
+        const book = target('apps/crossdraft/index.html')
+        const notes = target('apps/crossdraft/on-my-way/index.html')
+        const pages = target('apps/crossdraft/on-my-way/book.html')
+        const red = target('apps/crossdraft/art/red.jpg')
+        const click = async (selector) => {
+          const control = p.locator(selector)
+          if (width < 800) await control.tap()
+          else await control.click()
+        }
+        const decode = async (selector) =>
+          p.locator(selector).evaluateAll(async (images) => {
+            await Promise.all(
+              images.map((img) => {
+                img.loading = 'eager'
+                return img.decode()
+              }),
+            )
+            return images.map((img) => img.src)
+          })
+
+        assert.equal(p.url(), book + '#page=4&cut=56')
+        assert.equal(await p.textContent('#work'), '盐场')
+        assert.equal((await decode('#pair img')).length, 2)
+        assert.equal(await p.inputValue('#split'), '56')
+        await click('#pm')
+        assert.equal(await p.inputValue('#split'), '0')
+        await click('#both')
+        await p.locator('#split').press('ArrowLeft')
+        assert.equal(await p.inputValue('#split'), '49')
+        await click('#lang')
+        assert.equal(await p.textContent('#work'), 'Salt Pans')
+        await click('#next')
+        assert.equal(await p.textContent('#work'), 'First Crossing')
+        await click('#openArt')
+        await click('#zoom')
+        assert.equal(await p.getAttribute('#zoom', 'aria-pressed'), 'true')
+        await p.keyboard.press('Escape')
+        await click('#previous')
+        assert.equal(await p.inputValue('#split'), '49')
+        await click('#menu')
+        assert.equal(await p.locator('#catalogue button').count(), 9)
+        const preview = await decode('#catalogue img')
+        assert.equal(preview.length, 10)
+        assert.ok(preview.includes(red))
+        await click('#catalogue [data-n="6"]')
+        assert.equal((await decode('#openArt img'))[0], target('apps/crossdraft/art/section-en.png'))
+        await click('#lang')
+        assert.equal((await decode('#openArt img'))[0], target('apps/crossdraft/art/section-zh.png'))
+        await click('#menu')
+        await click('#companion')
+        await p.waitForURL(notes)
+        await fit(p)
+        assert.equal(await p.locator('main details').count(), 16)
+        const pictures = await decode('main img')
+        assert.equal(pictures.length, 8)
+        assert.equal(new Set(pictures).size, 7)
+        assert.equal(pictures[1], red)
+        assert.equal(pictures[6], pictures[7])
+        await click('#on-the-line details:first-of-type summary')
+        await click('#on-the-line details[lang="en"] summary')
+        assert.equal(await p.locator('#on-the-line details[open]').count(), 2)
+        await click('header a[href="book.html"]')
+        await p.waitForURL(pages)
+        assert.deepEqual(await decode('figure img'), pictures)
+        await click('#p1 a[href="#p2"]')
+        await p.waitForURL(pages + '#p2')
+        await click('#p2 .page-link')
+        await p.waitForURL(notes + '#borrowed-red')
+        await click('footer a[href="book.html#long"]')
+        await p.waitForURL(pages + '#long')
+        await p.locator('.to-book').waitFor({ state: 'visible' })
+        assert.equal(await p.locator('section nav:visible').count(), 0)
+        assert.equal(await p.locator('figure:visible').count(), 8)
+        await fit(p)
+        await click('footer a[href="#p1"]')
+        await p.waitForURL(pages + '#p1')
+        await click('header a[href="../index.html"]')
+        await p.waitForURL(book)
+        assert.equal(await p.textContent('#work'), '过堂风')
+        return '盐场晨暮、放大与双语图解，主册 9 页，配册 16 则画记、8 页和长图'
       })
       await action('hinge-lab', async (p) => {
         const prev = await ink(p)

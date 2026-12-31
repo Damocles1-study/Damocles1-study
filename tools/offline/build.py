@@ -23,17 +23,17 @@ who = "Damocles1-study"
 site = "https://damocles1-study.github.io/"
 gh = "https://github.com/" + who + "/"
 ROOT = "作品集"
-outname = "Portfolio-Offline-2026.12.zip"
+outname = "Portfolio-Offline-2026.12.2.zip"
 
 
 def options():
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument(
-        "--repos", type=Path, help="已克隆 25 个仓库的共同上层目录，仓库目录名须与 GitHub 一致"
+        "--repos", type=Path, help="已克隆 26 个仓库的共同上层目录，仓库目录名须与 GitHub 一致"
     )
     group.add_argument(
-        "--fetch", action="store_true", help="从 GitHub 拉取清单中的 184 个文件，约 51 MB"
+        "--fetch", action="store_true", help="从 GitHub 拉取清单中的 214 个文件，约 59 MB"
     )
     parser.add_argument(
         "--out", type=Path, default=Path(outname), help="新的 ZIP 路径，不覆盖已有文件"
@@ -100,14 +100,16 @@ projects = snapshot["projects"]
 meta = snapshot["sources"]
 snaps = snapshot["screenshots"]
 jobs = [(n, r) for n, info in meta.items() for r in info["sources"]]
-assert len(projects) == 24 and len(meta) == 25 and len(jobs) == 184
+assert len(projects) == 25 and len(meta) == 26 and len(jobs) == 214
+assert set(meta) == set(projects) | {who}
+assert set(snaps) == set(projects)
 print("按提交读取并核对", len(jobs), "个文件", flush=True)
 with ThreadPoolExecutor(max_workers=4) as pool:
     inputs = dict(pool.map(read_input, jobs))
 
 
 def file(n, rel):
-    inspected.add(n)
+    inspected.add((n, rel))
     return inputs[(n, rel)]
 
 
@@ -140,12 +142,19 @@ demos = {
     ),
     "hinge-lab": ("index.html", "index.html"),
     "kaoyan-408": ("index.html", "模拟器_循环队列.html"),
+    "crossdraft": (
+        "index.html#page=4&cut=56",
+        "index.html gallery.css gallery.js works.js art/*.jpg art/*.png "
+        "on-my-way/index.html on-my-way/notes.css on-my-way/book.html "
+        "on-my-way/book.css on-my-way/art/*.jpg",
+    ),
 }
 additional = {
     "pcb-microvia": ("三帧补查", "threshold/index.html#sample=2&limit=25"),
     "microsight": ("第二束光", "second-light/index.html#board-07"),
     "qujing-vision": ("导出误差", "transfer/model.html#transfer"),
     "qishan": ("见微读本", "见微.html"),
+    "crossdraft": ("读《顺路》", "on-my-way/index.html"),
 }
 zfiles = {}
 origin = {}
@@ -239,7 +248,7 @@ for n, t in projects.items():
     pics = snaps[n]["images"]
     assert all(img["alt"] for img in pics)
     ordered = sorted(pics, key=lambda a: a["path"] != t["source"])
-    assert ordered[0]["sha256"] == t["sha"]
+    assert ordered[0]["path"] == t["source"] and ordered[0]["sha256"] == t["sha"]
     photo_data[n] = {"title": t["name"], "images": []}
     for i, img in enumerate(ordered):
         rel = img["path"]
@@ -254,7 +263,7 @@ for n, t in projects.items():
         photo_data[n]["images"].append(
             {"src": dest, "alt": img["alt"], "w": img["natural"][0], "h": img["natural"][1]}
         )
-assert sum(len(r["images"]) for r in photo_data.values()) == 111
+assert sum(len(r["images"]) for r in photo_data.values()) == 116
 assert (
     len(
         {
@@ -263,7 +272,7 @@ assert (
             for v in t["images"]
         }
     )
-    == 111
+    == 116
 )
 add("site/portfolio.css", file(who, "docs/portfolio.css"), sc(who, "docs/portfolio.css"))
 add("site/cinema.css", file(who, "docs/cinema.css"), sc(who, "docs/cinema.css"))
@@ -292,6 +301,9 @@ def anchor(href, label, cls="", key="", blank=False):
 
 
 t = localcsp(file(who, "docs/index.html").decode())
+# The pinned website still links to the previous release. Never offer a recursive download.
+t, removed = re.subn(r'<a class="offline" [^>]+>.*?</a>', "", t, flags=re.S)
+assert removed == 1 and "Portfolio-Offline-" not in t
 t = (
     t.replace('href="portfolio.css"', 'href="site/portfolio.css"')
     .replace('src="portfolio.js"', 'src="site/portfolio.js"')
@@ -311,53 +323,17 @@ t = st(
     t,
     "<main>",
     """<main>
-<div class="wrap tour"><button type="button" id="onlyLocal">10 项可离线操作</button>
+<div class="wrap tour"><button type="button" id="onlyLocal">11 项可离线操作</button>
 <a href="site/in-action.html#vision">视觉实录</a>
 <a href="site/in-action.html#review">四科复盘</a>
 <a href="site/in-action.html#drive">止线试驾录像</a>
-<span>点图翻看 111 张运行截图　↗ 需联网</span></div>""",
+<span>点图翻看 116 张运行截图　↗ 需联网</span></div>""",
 )
 t = st(
     t,
     '<button data-kind="vision"',
     '<button data-kind="offline" aria-pressed="false">可离线操作</button><button data-kind="vision"',
 )
-t = localcsp(file(who, "docs/index.html").decode())
-t = (
-    t.replace('href="portfolio.css"', 'href="site/portfolio.css"')
-    .replace('src="portfolio.js"', 'src="site/portfolio.js"')
-    .replace('src="screenshots/', 'src="site/screenshots/')
-    .replace('href="in-action.html', 'href="site/in-action.html')
-)
-t = st(
-    t,
-    "</head>",
-    '<link rel="stylesheet" href="site/offline.css">\n<script src="site/offline.js" defer></script>\n</head>',
-)
-t = st(t, "<span>个人作品集</span>", "<span>离线作品集</span>")
-t = st(
-    t, "<title>Damocles1-study · 个人作品集</title>", "<title>离线作品集 · Damocles1-study</title>"
-)
-t = st(
-    t,
-    "<main>",
-    """<main>
-<div class="wrap tour"><button type="button" id="onlyLocal">10 项可离线操作</button>
-<a href="site/in-action.html#vision">视觉实录</a>
-<a href="site/in-action.html#review">四科复盘</a>
-<a href="site/in-action.html#drive">止线试驾录像</a>
-<span>点图翻看 111 张运行截图　↗ 需联网</span></div>""",
-)
-t = st(
-    t,
-    '<button data-kind="vision"',
-    '<button data-kind="offline" aria-pressed="false">可离线操作</button><button data-kind="vision"',
-)
-
-
-def picture(n, el):
-    d = photo_data[n]
-    return anchor(d["images"][0]["src"], el.strip(), "frame", n)
 
 
 def product_page(n, chunk, hero):
@@ -384,7 +360,7 @@ def product_page(n, chunk, hero):
         if n == "kaoyan-408":
             label = "离线队列"
         links.append(anchor(link(n), e(label), cls, blank=True))
-        if hero and n in additional:
+        if n in additional and (hero or n == "crossdraft"):
             links.append(anchor(another(n), e(additional[n][0]), blank=True))
     if n == "drive-demo":
         links.append(anchor("site/in-action.html#drive", "看试驾实录" if hero else "试驾实录", cls))
@@ -429,7 +405,7 @@ def editor(match):
 t, k = re.subn(
     r'<article class="card" [^>]*data-slug="([^"]+)"[^>]*>.*?</article>', editor, t, flags=re.S
 )
-assert k == 24
+assert k == len(projects)
 for n, x in projects.items():
     assert t.count('data-open="' + n + '"') == (4 if n in list(projects)[:6] else 2), n
 t = (
@@ -529,7 +505,7 @@ add("site/cinema.js", cinema, sc(who, "docs/cinema.js"))
 
 read = (
     """Damocles1-study　/　作品集离线演示
-2026.12.30
+2026.12.31
 
 完整解压，双击“打开作品集.html”。浏览器推荐 Chrome。保留两个子目录和目录间的相对位置。
 不需要账号、服务器、模型、摄像头或安装程序。无需更改系统安全设置。
@@ -542,9 +518,11 @@ read = (
   4　点画面打开多图查看器。左右键或触控翻页，Esc 返回，点“原图”在新标签查看原尺寸。
   5　点击“操作实录”看三段无声录像。视觉和四科实录各 30 秒，有分段跳转和解说字幕。
      若浏览器无法直接播放，可用系统播放器打开 site/clips 中的 MP4 文件，字幕另存为同名中文 VTT。
+  6　翻开《过堂风》，在《盐场》拖动分界线对看晨暮。
+     回到“全册”点《顺路》，可同时展开中英文画记，或点“翻画册”切换到八页小册。
 
 本机可以操作
-  微孔复判　微鉴　取景　栖山　StudyMate　帧队列实验　收齐　月湾路口　合页　408 循环队列
+  微孔复判　微鉴　取景　栖山　StudyMate　帧队列实验　收齐　月湾路口　合页　408 循环队列　过堂风（含配册《顺路》）
   其余项目可以浏览实际运行画面。完整的桌面端、题库、真实车辆照片、训练权重与存档均未打包。
   月湾路口需要浏览器支持 WebGL。收齐可以点选内置的合成名单，无须导入真实文件。
   408 只带模拟器，不附试题。栖山的练习和手记只在当前页面暂存，刷新后清空，不读写个人进度。
@@ -554,9 +532,10 @@ read = (
 
 资料与来源
   页面、实图和视频来自下列仓库的公开版本。离线版调整了导航和字幕加载，另加图片浏览器。
-  运行图共 111 张，均保留原图字节。完整截图文件的来源与校验值见 site/sources.txt。
+  运行图共 116 张，均保留原图字节。完整截图文件的来源与校验值见 site/sources.txt。
   Three.js 保留所附 MIT 许可，见 apps/stopline-junction/vendor/THREE-LICENSE.txt。
   寄景使用的馆藏来源见 https://github.com/Damocles1-study/fieldpost/blob/main/docs/credits.md
+  《过堂风》和《顺路》的绘画底图由 ChatGPT 生成，主册的候船亭剖面示意图由代码绘制。
   收录作品与第三方内容各自保留原有权利。此合集中没有为这些项目追加许可。
 
 """
@@ -585,7 +564,7 @@ add(
     "".join(hashlib.sha256(b).hexdigest() + "  " + k + "\n" for k, b in sorted(zfiles.items())),
 )
 
-if len(inspected) != 25 or len(zfiles) != 189:
+if inspected != set(jobs) or len(demos) != 11 or len(zfiles) != 219:
     raise ValueError("请复核打包范围")
 
 
@@ -593,7 +572,7 @@ def assemble(files):
     stream = io.BytesIO()
     with zipfile.ZipFile(stream, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=7) as packed:
         for name, content in files.items():
-            entry = zipfile.ZipInfo(ROOT + "/" + name, (2026, 12, 30, 0, 0, 0))
+            entry = zipfile.ZipInfo(ROOT + "/" + name, (2026, 12, 31, 0, 0, 0))
             entry.create_system = 3
             entry.compress_type = (
                 zipfile.ZIP_STORED
